@@ -1,50 +1,6 @@
 {
-  "generatedAt": "2026-11-28T15:47:53.335Z",
+  "generatedAt": "2026-11-29T15:49:58.479Z",
   "events": [
-    {
-      "name": "Free Bachata dance class!",
-      "url": "https://www.meetup.com/funeventsinny/events/315654765/",
-      "startDate": "2026-11-28T16:00:00.000Z",
-      "endDate": "2026-11-28T16:00:00.000Z",
-      "location": "X-Space LIC — 40-46 24th Street, Queens County, NY, Queens County, NY, US",
-      "performer": "Fun events in NY!",
-      "organizer": "Fun events in NY!",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "2nd Annual Friendsgiving Phone Photo Walk: LIC Queens to Greenpoint Brooklyn",
-      "url": "https://www.meetup.com/amcnynj/events/317356603/",
-      "startDate": "2026-11-28T16:00:00.000Z",
-      "endDate": "2026-11-28T16:00:00.000Z",
-      "location": "Queens Public Library at Hunters Point — 47-40 Center Blvd, Long Island City, NY 11109, Queens County, NY, Queens County, NY, us",
-      "performer": "Appalachian Mountain Club New York-North Jersey",
-      "organizer": "Appalachian Mountain Club New York-North Jersey",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Adult Laser Tag - Edgewater",
-      "url": "https://www.meetup.com/north-jersey-bowling-soccer-volleyball/events/316744336/",
-      "startDate": "2026-11-28T22:00:00.000Z",
-      "endDate": "2026-11-28T22:00:00.000Z",
-      "location": "43 The Promenade — 43 The Promenade, Edgewater, NJ 07020, USA, Edgewater, NJ, Edgewater, NJ, us",
-      "performer": "North Jersey Bowling, Volleyball, Tennis & More",
-      "organizer": "North Jersey Bowling, Volleyball, Tennis & More",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "The Connection Experiment NYC (Nov 28, In Person)",
-      "url": "https://www.meetup.com/nyc-connection-experiment/events/317200876/",
-      "startDate": "2026-11-29T00:30:00.000Z",
-      "endDate": "2026-11-29T00:30:00.000Z",
-      "location": "Midtown Manhattan — Midtown Manhattan, New York, NY, USA, New York, NY, New York, NY, us",
-      "performer": "The Connection Experiment",
-      "organizer": "The Connection Experiment",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
     {
       "name": "🕊 UPPER WEST SIDE GIRL CLUB COFFEE WALK 🍁",
       "url": "https://www.meetup.com/girlsgoexplorenyc/events/317260044/",
@@ -53,6 +9,39 @@
       "location": "Variety Coffee Roasters — 455 Amsterdam Ave, New York, NY, New York, NY, us",
       "performer": "Girls Go Explore NYC",
       "organizer": "Girls Go Explore NYC",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Sunday in the Woods -2-Mile Hike at Tenafly Nature Center",
+      "url": "https://www.meetup.com/gilligansadventures/events/317539776/",
+      "startDate": "2026-11-29T16:00:00.000Z",
+      "endDate": "2026-11-29T16:00:00.000Z",
+      "location": "Tenafly Nature Center — 313 Hudson Ave, Tenafly, NJ 07670, USA, Tenafly, NJ, Tenafly, NJ, us",
+      "performer": "Gilligan's Adventures",
+      "organizer": "Gilligan's Adventures",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Walk the Westside",
+      "url": "https://www.meetup.com/meetup-group-ssbfojyr/events/317365376/",
+      "startDate": "2026-11-29T17:00:00.000Z",
+      "endDate": "2026-11-29T17:00:00.000Z",
+      "location": "Dinosaur Bar-B-Que — 700 W 125th St, New York, NY 10027, USA, New York, NY, New York, NY, us",
+      "performer": "Walkers United",
+      "organizer": "Walkers United",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "MANHATTAN, NY - Practical Philosophy Meetup - 🗽🇺🇸",
+      "url": "https://www.meetup.com/practical-philosophy-club-new-york/events/316334889/",
+      "startDate": "2026-11-29T23:00:00.000Z",
+      "endDate": "2026-11-29T23:00:00.000Z",
+      "location": "Olympic Tower Atrium — 645 5th Ave, New York, NY, New York, NY, us",
+      "performer": "Practical Philosophy Club - New York 🇺🇸",
+      "organizer": "Practical Philosophy Club - New York 🇺🇸",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -66,6 +55,17 @@
       "organizer": "",
       "ticketPrice": "",
       "source": "https://www.eventbrite.com/d/online/conference/"
+    },
+    {
+      "name": "NY's Biggest Professional Networking Mixer - Entrepreneur, Tech & Game-Changers",
+      "url": "https://www.meetup.com/meetup-group-grbqwgeh/events/316791882/",
+      "startDate": "2026-11-30T23:30:00.000Z",
+      "endDate": "2026-11-30T23:30:00.000Z",
+      "location": "Elsie Rooftop — 1412 Broadway, New York, NY 10018, USA, New York, NY, New York, NY, us",
+      "performer": "NY Tech, Creatives, and Business Professionals Happy Hour",
+      "organizer": "NY Tech, Creatives, and Business Professionals Happy Hour",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
       "name": "Roofing Matters: Safety, Performance and Sustainability",
@@ -88,28 +88,6 @@
       "organizer": "",
       "ticketPrice": "",
       "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Men’s Role in tackling male violence against women and girls",
-      "url": "https://www.eventbrite.co.uk/e/mens-role-in-tackling-male-violence-against-women-and-girls-tickets-2003928311524",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Trauma-Informed Care: Understanding the Impact of Intergenerational Trauma",
-      "url": "https://www.meetup.com/anti-racism-international-usa-canada-and-europe/events/317526272/",
-      "startDate": "2026-12-01T14:30:00.000Z",
-      "endDate": "2026-12-01T14:30:00.000Z",
-      "location": "",
-      "performer": "Anti-Racism International: USA, Canada, and Europe",
-      "organizer": "Anti-Racism International: USA, Canada, and Europe",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
       "name": "AI at work: Tool, Teammate or Threat?",
@@ -178,19 +156,19 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "ITPM End of Year 2026 Online Conference",
-      "url": "https://www.eventbrite.co.uk/e/itpm-end-of-year-2026-online-conference-tickets-2001391143787",
-      "startDate": "2026-12-06",
-      "endDate": "2026-12-06",
-      "location": "",
-      "performer": "",
-      "organizer": "",
+      "name": "NYC Holiday Magic: Dyker Heights Christmas Lights Stroll",
+      "url": "https://www.meetup.com/socially-awkward-but-im-trying/events/317365065/",
+      "startDate": "2026-12-05T21:00:00.000Z",
+      "endDate": "2026-12-05T21:00:00.000Z",
+      "location": "Herald Square — Herald Square, New York, NY, USA, New York, NY, New York, NY, us",
+      "performer": "Socially Awkward but I'm Trying",
+      "organizer": "Socially Awkward but I'm Trying",
       "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Burn IN Not OUT!  Making Cultural Shifts for Youth to Lead",
-      "url": "https://www.eventbrite.com/e/burn-in-not-out-making-cultural-shifts-for-youth-to-lead-registration-2000278393521",
+      "name": "ITPM End of Year 2026 Online Conference",
+      "url": "https://www.eventbrite.co.uk/e/itpm-end-of-year-2026-online-conference-tickets-2001391143787",
       "startDate": "2026-12-06",
       "endDate": "2026-12-06",
       "location": "",
@@ -279,6 +257,17 @@
     {
       "name": "Fixation de loyer 2027 : Découvrez les prédictions en primeur",
       "url": "https://www.eventbrite.ca/e/fixation-de-loyer-2027-decouvrez-les-predictions-en-primeur-tickets-2000654113309",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "location": "",
+      "performer": "",
+      "organizer": "",
+      "ticketPrice": "",
+      "source": "https://www.eventbrite.com/d/online/conference/"
+    },
+    {
+      "name": "An Overview of IR(ME)R for All X-ray Referrers (Online) - MTW",
+      "url": "https://www.eventbrite.co.uk/e/an-overview-of-irmer-for-all-x-ray-referrers-online-mtw-registration-1985789505868",
       "startDate": "2026-12-15",
       "endDate": "2026-12-15",
       "location": "",
