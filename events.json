@@ -1,72 +1,6 @@
 {
-  "generatedAt": "2026-11-30T19:41:04.721Z",
+  "generatedAt": "2026-12-02T03:28:04.563Z",
   "events": [
-    {
-      "name": "NY's Biggest Professional Networking Mixer - Entrepreneur, Tech & Game-Changers",
-      "url": "https://www.meetup.com/meetup-group-grbqwgeh/events/316791882/",
-      "startDate": "2026-11-30T23:30:00.000Z",
-      "endDate": "2026-11-30T23:30:00.000Z",
-      "location": "Elsie Rooftop — 1412 Broadway, New York, NY 10018, USA, New York, NY, New York, NY, us",
-      "performer": "NY Tech, Creatives, and Business Professionals Happy Hour",
-      "organizer": "NY Tech, Creatives, and Business Professionals Happy Hour",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Roofing Matters: Safety, Performance and Sustainability",
-      "url": "https://www.eventbrite.co.uk/e/roofing-matters-safety-performance-and-sustainability-tickets-1995907993537",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Men’s Role in tackling male violence against women and girls",
-      "url": "https://www.eventbrite.co.uk/e/mens-role-in-tackling-male-violence-against-women-and-girls-tickets-2003928311524",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Startups, Investors, Experts Networking & Pitch Event NYC",
-      "url": "https://www.meetup.com/startup-pitch-networking-nyc/events/317311451/",
-      "startDate": "2026-12-01T00:00:00.000Z",
-      "endDate": "2026-12-01T00:00:00.000Z",
-      "location": "The Three Monkeys — 832 8th Ave, New York, NY 10019, USA, New York, NY, New York, NY, us",
-      "performer": "Startup Pitch & Networking – NYC",
-      "organizer": "Startup Pitch & Networking – NYC",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "AI at work: Tool, Teammate or Threat?",
-      "url": "https://www.eventbrite.co.uk/e/ai-at-work-tool-teammate-or-threat-tickets-1995683519128",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-02",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Claude Cowork: What AI Agent Skills Are + How to Customize Them",
-      "url": "https://www.meetup.com/above-the-model/events/316684583/",
-      "startDate": "2026-12-02T00:00:00.000Z",
-      "endDate": "2026-12-02T00:00:00.000Z",
-      "location": "",
-      "performer": "Above the Model",
-      "organizer": "Above the Model",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
     {
       "name": "LeadDev New York Meetup",
       "url": "https://www.meetup.com/leaddev-meetup-newyork/events/317405833/",
@@ -77,17 +11,6 @@
       "organizer": "LeadDev Meetup - New York",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Rebellious Business Networking Event",
-      "url": "https://www.eventbrite.co.uk/e/rebellious-business-networking-event-tickets-1979114949089",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
       "name": "Paid By Monday: Build a Side Hustle with AI in One Weekend",
@@ -119,6 +42,17 @@
       "location": "New-York Historical Society Museum & Library — 170 Central Park West, New York, NY, New York, NY, us",
       "performer": "Silent Book Club NYC",
       "organizer": "Silent Book Club NYC",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Hypnosis for Addictions: Find the Same Relief in Healthier Ways",
+      "url": "https://www.meetup.com/reprogram-your-subconscious-group/events/317594988/",
+      "startDate": "2026-12-05T00:00:00.000Z",
+      "endDate": "2026-12-05T00:00:00.000Z",
+      "location": "",
+      "performer": "The Bridge - Hypnotherapy",
+      "organizer": "The Bridge - Hypnotherapy",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -211,6 +145,17 @@
       "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
+      "name": "Dementia Progression:  What to Expect",
+      "url": "https://www.eventbrite.com/e/dementia-progression-what-to-expect-tickets-2004329645926",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-08",
+      "location": "",
+      "performer": "",
+      "organizer": "",
+      "ticketPrice": "",
+      "source": "https://www.eventbrite.com/d/online/conference/"
+    },
+    {
       "name": "Multidisciplinary updates on Breast Cancer Management",
       "url": "https://www.eventbrite.co.uk/e/multidisciplinary-updates-on-breast-cancer-management-tickets-1991183228638",
       "startDate": "2026-12-09",
@@ -255,6 +200,17 @@
       "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
+      "name": "An Overview of IR(ME)R for All X-ray Referrers (Online) - MTW",
+      "url": "https://www.eventbrite.co.uk/e/an-overview-of-irmer-for-all-x-ray-referrers-online-mtw-registration-1985789505868",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "location": "",
+      "performer": "",
+      "organizer": "",
+      "ticketPrice": "",
+      "source": "https://www.eventbrite.com/d/online/conference/"
+    },
+    {
       "name": "【重辦加開・篩查專場】CPT持續專業培訓課程 - 科技賦能合規教學系列：高效客戶名稱篩查及交易監察實務",
       "url": "https://www.eventbrite.hk/e/cpt--tickets-2005113754215",
       "startDate": "2026-12-17",
@@ -288,15 +244,26 @@
       "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
-      "name": "The Dinner Table Conversation: Who Taught You What Love Should Cost?",
-      "url": "https://www.meetup.com/mindful-dating-dinner-conversations-that-heal/events/317202804/",
-      "startDate": "2026-12-21T00:00:00.000Z",
-      "endDate": "2026-12-21T00:00:00.000Z",
+      "name": "Leading with Kindness: A Practical Approach",
+      "url": "https://www.eventbrite.co.uk/e/leading-with-kindness-a-practical-approach-tickets-2004435437351",
+      "startDate": "2027-01-20",
+      "endDate": "2027-01-20",
       "location": "",
-      "performer": "The Mindful Dating Dinner Table: Conversations That Heal",
-      "organizer": "The Mindful Dating Dinner Table: Conversations That Heal",
+      "performer": "",
+      "organizer": "",
       "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+      "source": "https://www.eventbrite.com/d/online/conference/"
+    },
+    {
+      "name": "Change: Like it or loathe it? Practical ways to make it work for you",
+      "url": "https://www.eventbrite.co.uk/e/change-like-it-or-loathe-it-practical-ways-to-make-it-work-for-you-tickets-2004360548356",
+      "startDate": "2027-01-27",
+      "endDate": "2027-01-27",
+      "location": "",
+      "performer": "",
+      "organizer": "",
+      "ticketPrice": "",
+      "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
       "name": "Planting in a post AI world",
