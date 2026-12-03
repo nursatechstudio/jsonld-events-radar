@@ -1,22 +1,11 @@
 {
-  "generatedAt": "2026-12-02T03:28:04.563Z",
+  "generatedAt": "2026-12-03T08:09:25.837Z",
   "events": [
     {
-      "name": "LeadDev New York Meetup",
-      "url": "https://www.meetup.com/leaddev-meetup-newyork/events/317405833/",
-      "startDate": "2026-12-02T23:00:00.000Z",
-      "endDate": "2026-12-02T23:00:00.000Z",
-      "location": "Ro - The Patient Company — 625 6th Ave 4th fl, New York, NY 10011, USA, New York, NY, New York, NY, us",
-      "performer": "LeadDev Meetup - New York",
-      "organizer": "LeadDev Meetup - New York",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Paid By Monday: Build a Side Hustle with AI in One Weekend",
-      "url": "https://www.eventbrite.com/e/paid-by-monday-build-a-side-hustle-with-ai-in-one-weekend-tickets-2004101066238",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
+      "name": "Suicide Assessment and Brief Interventions",
+      "url": "https://www.eventbrite.com/e/suicide-assessment-and-brief-interventions-tickets-2004524557913",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
       "location": "",
       "performer": "",
       "organizer": "",
@@ -46,13 +35,13 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Hypnosis for Addictions: Find the Same Relief in Healthier Ways",
-      "url": "https://www.meetup.com/reprogram-your-subconscious-group/events/317594988/",
-      "startDate": "2026-12-05T00:00:00.000Z",
-      "endDate": "2026-12-05T00:00:00.000Z",
-      "location": "",
-      "performer": "The Bridge - Hypnotherapy",
-      "organizer": "The Bridge - Hypnotherapy",
+      "name": "Free hiphop dance class!",
+      "url": "https://www.meetup.com/funeventsinny/events/316274562/",
+      "startDate": "2026-12-05T16:00:00.000Z",
+      "endDate": "2026-12-05T16:00:00.000Z",
+      "location": "X-Space LIC — 40-46 24th Street, Queens County, NY, Queens County, NY, US",
+      "performer": "Fun events in NY!",
+      "organizer": "Fun events in NY!",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -62,6 +51,17 @@
       "startDate": "2026-12-05T19:00:00.000Z",
       "endDate": "2026-12-05T19:00:00.000Z",
       "location": "Marquee New York — 289 10th Avenue, New York, NY, New York, NY, us",
+      "performer": "Socially Awkward but I'm Trying",
+      "organizer": "Socially Awkward but I'm Trying",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Boardgames & Cookies",
+      "url": "https://www.meetup.com/socially-awkward-but-im-trying/events/317399414/",
+      "startDate": "2026-12-05T20:00:00.000Z",
+      "endDate": "2026-12-05T20:00:00.000Z",
+      "location": "601 Lexington Ave — 601 Lexington Avenue, New York, NY, New York, NY, US",
       "performer": "Socially Awkward but I'm Trying",
       "organizer": "Socially Awkward but I'm Trying",
       "ticketPrice": "",
@@ -88,6 +88,17 @@
       "organizer": "",
       "ticketPrice": "",
       "source": "https://www.eventbrite.com/d/online/conference/"
+    },
+    {
+      "name": "🕊 UPPER EAST SIDE GIRL CLUB COFFEE WALK",
+      "url": "https://www.meetup.com/girlsgoexplorenyc/events/317585453/",
+      "startDate": "2026-12-06T16:00:00.000Z",
+      "endDate": "2026-12-06T16:00:00.000Z",
+      "location": "Zuri Coffee — 1443 York Ave, New York, NY 10075, USA, New York, NY, New York, NY, us",
+      "performer": "Girls Go Explore NYC",
+      "organizer": "Girls Go Explore NYC",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
       "name": "Octane 2026 Intermediate Excel Bootcamp",
@@ -156,6 +167,17 @@
       "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
+      "name": "How to Land a Job in 2027: Build Your Strategy for the New Year",
+      "url": "https://www.eventbrite.com/e/how-to-land-a-job-in-2027-build-your-strategy-for-the-new-year-tickets-1995864419205",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-08",
+      "location": "",
+      "performer": "",
+      "organizer": "",
+      "ticketPrice": "",
+      "source": "https://www.eventbrite.com/d/online/conference/"
+    },
+    {
       "name": "Multidisciplinary updates on Breast Cancer Management",
       "url": "https://www.eventbrite.co.uk/e/multidisciplinary-updates-on-breast-cancer-management-tickets-1991183228638",
       "startDate": "2026-12-09",
@@ -167,6 +189,28 @@
       "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
+      "name": "Plato's Timaeus and Critias",
+      "url": "https://www.meetup.com/nyc-philosophy-salon/events/317665760/",
+      "startDate": "2026-12-09T00:00:00.000Z",
+      "endDate": "2026-12-09T00:00:00.000Z",
+      "location": "",
+      "performer": "NYC Philosophy Salon",
+      "organizer": "NYC Philosophy Salon",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "NYC Airflow Meetup at Datadog!",
+      "url": "https://www.meetup.com/nyc-apache-airflow-meetup/events/316969148/",
+      "startDate": "2026-12-10T22:30:00.000Z",
+      "endDate": "2026-12-10T22:30:00.000Z",
+      "location": "Datadog — New York Times Bldg, 620 8th Ave, New York, NY 10018, USA, New York, NY, New York, NY, us",
+      "performer": "NYC Apache Airflow Meetup",
+      "organizer": "NYC Apache Airflow Meetup",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
       "name": "Restoring Mentalization: Attachment-Focused MBT for Clinical Practice",
       "url": "https://www.eventbrite.com/e/restoring-mentalization-attachment-focused-mbt-for-clinical-practice-tickets-1998961352215",
       "startDate": "2026-12-11",
@@ -176,6 +220,17 @@
       "organizer": "",
       "ticketPrice": "",
       "source": "https://www.eventbrite.com/d/online/conference/"
+    },
+    {
+      "name": "6.5 Mile George Washington Bridge Hike",
+      "url": "https://www.meetup.com/afternoonhiking/events/317660311/",
+      "startDate": "2026-12-12T17:45:00.000Z",
+      "endDate": "2026-12-12T17:45:00.000Z",
+      "location": "West 178th St & Fort Washington Ave — West 178th St & Fort Washington Ave, New York, NY, New York, NY, us",
+      "performer": "The New York Afternoon Hiking Meetup",
+      "organizer": "The New York Afternoon Hiking Meetup",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
       "name": "🍁SOHO GIRL CLUB COFFEE WALK 👯‍♀️ ☕️",
