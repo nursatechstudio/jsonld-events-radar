@@ -1,17 +1,6 @@
 {
-  "generatedAt": "2026-12-03T08:09:25.837Z",
+  "generatedAt": "2026-12-04T15:17:53.861Z",
   "events": [
-    {
-      "name": "Suicide Assessment and Brief Interventions",
-      "url": "https://www.eventbrite.com/e/suicide-assessment-and-brief-interventions-tickets-2004524557913",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-04",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
     {
       "name": "Rust NYC: The UnConf 2026.",
       "url": "https://www.meetup.com/rust-nyc/events/317259308/",
@@ -20,6 +9,17 @@
       "location": "Jay Conference Chelsea - Conference Center & Events Venue — 159 West 25th Street 2nd & 3rd Floors, New York, NY 10001, USA, New York, NY, New York, NY, us",
       "performer": "Rust NYC",
       "organizer": "Rust NYC",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Intro to Databases for AI (Relational, NoSQL, Vector)",
+      "url": "https://www.meetup.com/eli-the-computer-guy/events/317607032/",
+      "startDate": "2026-12-04T20:00:00.000Z",
+      "endDate": "2026-12-04T20:00:00.000Z",
+      "location": "",
+      "performer": "Eli the Computer Guy",
+      "organizer": "Eli the Computer Guy",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -35,13 +35,24 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Free hiphop dance class!",
-      "url": "https://www.meetup.com/funeventsinny/events/316274562/",
+      "name": "From Small Talk to Real Friendship",
+      "url": "https://www.meetup.com/a-new-relationship/events/317523259/",
+      "startDate": "2026-12-05T00:00:00.000Z",
+      "endDate": "2026-12-05T00:00:00.000Z",
+      "location": "",
+      "performer": "A New Relationship",
+      "organizer": "A New Relationship",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Buddhism 101 - Bodhicitta & basic meditation guide",
+      "url": "https://www.meetup.com/buddhism-101-maryland/events/317333395/",
       "startDate": "2026-12-05T16:00:00.000Z",
       "endDate": "2026-12-05T16:00:00.000Z",
-      "location": "X-Space LIC — 40-46 24th Street, Queens County, NY, Queens County, NY, US",
-      "performer": "Fun events in NY!",
-      "organizer": "Fun events in NY!",
+      "location": "",
+      "performer": "Buddhism 101 - Maryland",
+      "organizer": "Buddhism 101 - Maryland",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -50,18 +61,7 @@
       "url": "https://www.meetup.com/socially-awkward-but-im-trying/events/317358585/",
       "startDate": "2026-12-05T19:00:00.000Z",
       "endDate": "2026-12-05T19:00:00.000Z",
-      "location": "Marquee New York — 289 10th Avenue, New York, NY, New York, NY, us",
-      "performer": "Socially Awkward but I'm Trying",
-      "organizer": "Socially Awkward but I'm Trying",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Boardgames & Cookies",
-      "url": "https://www.meetup.com/socially-awkward-but-im-trying/events/317399414/",
-      "startDate": "2026-12-05T20:00:00.000Z",
-      "endDate": "2026-12-05T20:00:00.000Z",
-      "location": "601 Lexington Ave — 601 Lexington Avenue, New York, NY, New York, NY, US",
+      "location": "Sofy gallery — 153 10th Ave, New York, NY 10011, New York, NY, New York, NY, US",
       "performer": "Socially Awkward but I'm Trying",
       "organizer": "Socially Awkward but I'm Trying",
       "ticketPrice": "",
@@ -79,17 +79,6 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "ITPM End of Year 2026 Online Conference",
-      "url": "https://www.eventbrite.co.uk/e/itpm-end-of-year-2026-online-conference-tickets-2001391143787",
-      "startDate": "2026-12-06",
-      "endDate": "2026-12-06",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
       "name": "🕊 UPPER EAST SIDE GIRL CLUB COFFEE WALK",
       "url": "https://www.meetup.com/girlsgoexplorenyc/events/317585453/",
       "startDate": "2026-12-06T16:00:00.000Z",
@@ -99,127 +88,6 @@
       "organizer": "Girls Go Explore NYC",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Octane 2026 Intermediate Excel Bootcamp",
-      "url": "https://www.eventbrite.com/e/octane-2026-intermediate-excel-bootcamp-registration-2000262951333",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-10",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "2026 Clemson University Income Tax Course - Online Event - Third Offering",
-      "url": "https://www.eventbrite.com/e/2026-clemson-university-income-tax-course-online-event-third-offering-tickets-1992227034690",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-09",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "HBR Book Webinar:  The Scientific Mindset",
-      "url": "https://www.eventbrite.co.uk/e/hbr-book-webinar-the-scientific-mindset-tickets-2003708909286",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Meaningful Accessibility & VBBL Single-Exit Stair Updates",
-      "url": "https://www.eventbrite.ca/e/meaningful-accessibility-vbbl-single-exit-stair-updates-tickets-2005410371405",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "TSA Technical Series: Paint Chemistry 101",
-      "url": "https://www.eventbrite.ca/e/tsa-technical-series-paint-chemistry-101-tickets-1999408059328",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Dementia Progression:  What to Expect",
-      "url": "https://www.eventbrite.com/e/dementia-progression-what-to-expect-tickets-2004329645926",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "How to Land a Job in 2027: Build Your Strategy for the New Year",
-      "url": "https://www.eventbrite.com/e/how-to-land-a-job-in-2027-build-your-strategy-for-the-new-year-tickets-1995864419205",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Multidisciplinary updates on Breast Cancer Management",
-      "url": "https://www.eventbrite.co.uk/e/multidisciplinary-updates-on-breast-cancer-management-tickets-1991183228638",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-09",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Plato's Timaeus and Critias",
-      "url": "https://www.meetup.com/nyc-philosophy-salon/events/317665760/",
-      "startDate": "2026-12-09T00:00:00.000Z",
-      "endDate": "2026-12-09T00:00:00.000Z",
-      "location": "",
-      "performer": "NYC Philosophy Salon",
-      "organizer": "NYC Philosophy Salon",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "NYC Airflow Meetup at Datadog!",
-      "url": "https://www.meetup.com/nyc-apache-airflow-meetup/events/316969148/",
-      "startDate": "2026-12-10T22:30:00.000Z",
-      "endDate": "2026-12-10T22:30:00.000Z",
-      "location": "Datadog — New York Times Bldg, 620 8th Ave, New York, NY 10018, USA, New York, NY, New York, NY, us",
-      "performer": "NYC Apache Airflow Meetup",
-      "organizer": "NYC Apache Airflow Meetup",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Restoring Mentalization: Attachment-Focused MBT for Clinical Practice",
-      "url": "https://www.eventbrite.com/e/restoring-mentalization-attachment-focused-mbt-for-clinical-practice-tickets-1998961352215",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
       "name": "6.5 Mile George Washington Bridge Hike",
@@ -233,48 +101,15 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "🍁SOHO GIRL CLUB COFFEE WALK 👯‍♀️ ☕️",
-      "url": "https://www.meetup.com/girlsgoexplorenyc/events/317259007/",
+      "name": "🍄 Psychedelics & Addictions",
+      "url": "https://www.meetup.com/the-curious-psyche-psychedelics-nature-personal-growth/events/317556911/",
       "startDate": "2026-12-13T16:00:00.000Z",
       "endDate": "2026-12-13T16:00:00.000Z",
-      "location": "Ground Support Cafe — 399 West Broadway, New York, NY, New York, NY, us",
-      "performer": "Girls Go Explore NYC",
-      "organizer": "Girls Go Explore NYC",
+      "location": "",
+      "performer": "The Curious Psyche: Psychedelics, Nature & Personal Growth",
+      "organizer": "The Curious Psyche: Psychedelics, Nature & Personal Growth",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Fixation de loyer 2027 : Découvrez les prédictions en primeur",
-      "url": "https://www.eventbrite.ca/e/fixation-de-loyer-2027-decouvrez-les-predictions-en-primeur-tickets-2000654113309",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "An Overview of IR(ME)R for All X-ray Referrers (Online) - MTW",
-      "url": "https://www.eventbrite.co.uk/e/an-overview-of-irmer-for-all-x-ray-referrers-online-mtw-registration-1985789505868",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "【重辦加開・篩查專場】CPT持續專業培訓課程 - 科技賦能合規教學系列：高效客戶名稱篩查及交易監察實務",
-      "url": "https://www.eventbrite.hk/e/cpt--tickets-2005113754215",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-17",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
       "name": "Back to the Basics, Hosted by Salesforce",
@@ -288,59 +123,15 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "But That’s What They Said! Conceptual Accuracy Beyond the Words",
-      "url": "https://www.eventbrite.com/e/but-thats-what-they-said-conceptual-accuracy-beyond-the-words-tickets-2002824849038",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
+      "name": "Challenges we're facing",
+      "url": "https://www.meetup.com/community-seeking-depth-and-aliveness/events/317636395/",
+      "startDate": "2026-12-20T16:30:00.000Z",
+      "endDate": "2026-12-20T16:30:00.000Z",
       "location": "",
-      "performer": "",
-      "organizer": "",
+      "performer": "Community seeking Depth and Aliveness",
+      "organizer": "Community seeking Depth and Aliveness",
       "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Leading with Kindness: A Practical Approach",
-      "url": "https://www.eventbrite.co.uk/e/leading-with-kindness-a-practical-approach-tickets-2004435437351",
-      "startDate": "2027-01-20",
-      "endDate": "2027-01-20",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Change: Like it or loathe it? Practical ways to make it work for you",
-      "url": "https://www.eventbrite.co.uk/e/change-like-it-or-loathe-it-practical-ways-to-make-it-work-for-you-tickets-2004360548356",
-      "startDate": "2027-01-27",
-      "endDate": "2027-01-27",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Planting in a post AI world",
-      "url": "https://www.eventbrite.co.uk/e/planting-in-a-post-ai-world-tickets-2003064044478",
-      "startDate": "2027-01-27",
-      "endDate": "2027-01-27",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Breast MRI Course",
-      "url": "https://www.eventbrite.co.uk/e/breast-mri-course-tickets-2001203887699",
-      "startDate": "2027-02-05",
-      "endDate": "2027-02-05",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     }
   ]
 }
