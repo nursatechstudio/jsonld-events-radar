@@ -1,19 +1,41 @@
 {
-  "generatedAt": "2026-12-07T20:09:00.799Z",
+  "generatedAt": "2026-12-08T18:59:38.477Z",
   "events": [
     {
-      "name": "Letting Go of Your Ex - In Person and Online",
-      "url": "https://www.meetup.com/letting-go-workshops/events/317361474/",
-      "startDate": "2026-12-08T00:00:00.000Z",
-      "endDate": "2026-12-08T00:00:00.000Z",
-      "location": "1030 6th Avenue — 1030 6th Ave, New York, NY 10018, USA, New York, NY, New York, NY, us",
-      "performer": "Letting Go Workshops",
-      "organizer": "Letting Go Workshops",
+      "name": "The Writing Group – West Village Session",
+      "url": "https://www.meetup.com/thewritinggroup/events/317389028/",
+      "startDate": "2026-12-08T23:00:00.000Z",
+      "endDate": "2026-12-08T23:00:00.000Z",
+      "location": "Playhouse — 100A 7th Ave S, New York, NY, New York, NY, us",
+      "performer": "The Writing Group",
+      "organizer": "The Writing Group",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "[Tuesday] Discussion: Saying No",
+      "name": "*In Person* Practice and improve your public speaking skills!",
+      "url": "https://www.meetup.com/greenspeakers/events/317148071/",
+      "startDate": "2026-12-08T23:15:00.000Z",
+      "endDate": "2026-12-08T23:15:00.000Z",
+      "location": "Berkeley College — 3 East 43rd Street, New York, NY, New York, NY, US",
+      "performer": "Greenspeakers Toastmasters Club - Practice Public Speaking",
+      "organizer": "Greenspeakers Toastmasters Club - Practice Public Speaking",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Hypnosis to Overcome Fear: Feel Brave, Calm and Free to Move Forward",
+      "url": "https://www.meetup.com/reprogram-your-subconscious-group/events/317689487/",
+      "startDate": "2026-12-09T00:00:00.000Z",
+      "endDate": "2026-12-09T00:00:00.000Z",
+      "location": "",
+      "performer": "The Bridge - Hypnotherapy",
+      "organizer": "The Bridge - Hypnotherapy",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "[Upstairs location] [Tuesday] Discussion: Saying No",
       "url": "https://www.meetup.com/new-york-conversations/events/316294554/",
       "startDate": "2026-12-09T00:00:00.000Z",
       "endDate": "2026-12-09T00:00:00.000Z",
@@ -24,24 +46,13 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Postgres for the Sql Server DBA ~ Pat Wright",
-      "url": "https://www.meetup.com/dbavug/events/316965327/",
-      "startDate": "2026-12-09T17:00:00.000Z",
-      "endDate": "2026-12-09T17:00:00.000Z",
-      "location": "",
-      "performer": "Database Professionals Virtual Meetup Group",
-      "organizer": "Database Professionals Virtual Meetup Group",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "NYC Airflow Meetup at Datadog!",
-      "url": "https://www.meetup.com/nyc-apache-airflow-meetup/events/316969148/",
-      "startDate": "2026-12-10T22:30:00.000Z",
-      "endDate": "2026-12-10T22:30:00.000Z",
-      "location": "Datadog — New York Times Bldg, 620 8th Ave, New York, NY 10018, USA, New York, NY, New York, NY, us",
-      "performer": "NYC Apache Airflow Meetup",
-      "organizer": "NYC Apache Airflow Meetup",
+      "name": "🍜Asian Background Social: Lounge Asia Meetup (Easy English) @ New York 6pm",
+      "url": "https://www.meetup.com/loungeasiaamericas/events/317351776/",
+      "startDate": "2026-12-09T00:00:00.000Z",
+      "endDate": "2026-12-09T00:00:00.000Z",
+      "location": "The Folly — 92 W Houston St, New York, NY 10012, USA, New York, NY, New York, NY, us",
+      "performer": "🍜 Lounge Asia Americas | Asian Socials (Easy English)",
+      "organizer": "🍜 Lounge Asia Americas | Asian Socials (Easy English)",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -86,50 +97,6 @@
       "location": "Chelsea Market — 75 9th Ave, New York, NY, New York, NY, us",
       "performer": "New York Site Reliability Engineering Tech Talks",
       "organizer": "New York Site Reliability Engineering Tech Talks",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "AI TECH & Startup Night — Manhattan, New York",
-      "url": "https://www.meetup.com/nomad-new-york/events/317044934/",
-      "startDate": "2026-12-16T23:00:00.000Z",
-      "endDate": "2026-12-16T23:00:00.000Z",
-      "location": "Tap Haus 33 — 14 E 33rd St, New York, NY 10016, USA, New York, NY, New York, NY, us",
-      "performer": "NOMAD — FOUNDERS & INVESTORS NORTH AMERICA",
-      "organizer": "NOMAD — FOUNDERS & INVESTORS NORTH AMERICA",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Back to the Basics, Hosted by Salesforce",
-      "url": "https://www.meetup.com/sales-engineers-of-new-york/events/317456900/",
-      "startDate": "2026-12-17T22:30:00.000Z",
-      "endDate": "2026-12-17T22:30:00.000Z",
-      "location": "Salesforce Tower (Office) — 1095 6th Ave 17th Floor, New York, NY 10036, USA, New York, NY, New York, NY, us",
-      "performer": "Sales Engineers of New York (SENY)",
-      "organizer": "Sales Engineers of New York (SENY)",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "NYC Photo Walk: FiDi Holiday 🎄",
-      "url": "https://www.meetup.com/hazenyc/events/317509376/",
-      "startDate": "2026-12-19T17:30:00.000Z",
-      "endDate": "2026-12-19T17:30:00.000Z",
-      "location": "Financial District — Financial District, New York, NY, USA, New York, NY, New York, NY, us",
-      "performer": "Haze Photo Club NYC",
-      "organizer": "Haze Photo Club NYC",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "The Dinner Table Conversation: Who Taught You What Love Should Cost?",
-      "url": "https://www.meetup.com/mindful-dating-dinner-conversations-that-heal/events/317202804/",
-      "startDate": "2026-12-21T00:00:00.000Z",
-      "endDate": "2026-12-21T00:00:00.000Z",
-      "location": "",
-      "performer": "The Mindful Dating Dinner Table: Conversations That Heal",
-      "organizer": "The Mindful Dating Dinner Table: Conversations That Heal",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     }
