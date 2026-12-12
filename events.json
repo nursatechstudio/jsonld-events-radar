@@ -1,50 +1,6 @@
 {
-  "generatedAt": "2026-12-11T23:53:11.133Z",
+  "generatedAt": "2026-12-12T22:41:15.139Z",
   "events": [
-    {
-      "name": "A Global Online Business Opportunity For Prospective Online Entrepreneurs",
-      "url": "https://www.eventbrite.co.uk/e/a-global-online-business-opportunity-for-prospective-online-entrepreneurs-tickets-2004361332702",
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-12",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Building with Claude",
-      "url": "https://www.meetup.com/building-with-claude-jersey-city/events/317024486/",
-      "startDate": "2026-12-12T16:00:00.000Z",
-      "endDate": "2026-12-12T16:00:00.000Z",
-      "location": "Harborside Atrium — 147 Harborside Financial Center Platform, Jersey City, NJ, Jersey City, NJ, US",
-      "performer": "Building with Claude – Jersey City",
-      "organizer": "Building with Claude – Jersey City",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Free hiphop dance class!",
-      "url": "https://www.meetup.com/funeventsinny/events/316274565/",
-      "startDate": "2026-12-12T16:00:00.000Z",
-      "endDate": "2026-12-12T16:00:00.000Z",
-      "location": "X-Space LIC — 40-46 24th Street, Queens County, NY, Queens County, NY, US",
-      "performer": "Fun events in NY!",
-      "organizer": "Fun events in NY!",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "6.5 Mile George Washington Bridge Hike",
-      "url": "https://www.meetup.com/afternoonhiking/events/317660311/",
-      "startDate": "2026-12-12T17:45:00.000Z",
-      "endDate": "2026-12-12T17:45:00.000Z",
-      "location": "West 178th St & Fort Washington Ave — West 178th St & Fort Washington Ave, New York, NY, New York, NY, us",
-      "performer": "The New York Afternoon Hiking Meetup",
-      "organizer": "The New York Afternoon Hiking Meetup",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
     {
       "name": "Female Athlete Performance Summit",
       "url": "https://www.eventbrite.ca/e/female-athlete-performance-summit-tickets-1997395391384",
@@ -64,6 +20,17 @@
       "location": "Ground Support Cafe — 399 West Broadway, New York, NY, New York, NY, us",
       "performer": "Girls Go Explore NYC",
       "organizer": "Girls Go Explore NYC",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Uptown Reading Morning (Inwood)",
+      "url": "https://www.meetup.com/silentbookclubnyc/events/317513571/",
+      "startDate": "2026-12-13T16:00:00.000Z",
+      "endDate": "2026-12-13T16:00:00.000Z",
+      "location": "Buunni Coffee - Inwood — 4961 Broadway, New York, NY, New York, NY, us",
+      "performer": "Silent Book Club NYC",
+      "organizer": "Silent Book Club NYC",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -90,8 +57,8 @@
       "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
-      "name": "Fixation de loyer 2027 : Découvrez les prédictions en primeur",
-      "url": "https://www.eventbrite.ca/e/fixation-de-loyer-2027-decouvrez-les-predictions-en-primeur-tickets-2000654113309",
+      "name": "Fast PR for Creators & Businesses: Getting Press Without a Publicist",
+      "url": "https://www.eventbrite.com/e/fast-pr-for-creators-businesses-getting-press-without-a-publicist-tickets-2005552763303",
       "startDate": "2026-12-15",
       "endDate": "2026-12-15",
       "location": "",
@@ -101,41 +68,8 @@
       "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
-      "name": "An Overview of IR(ME)R for All X-ray Referrers (Online) - MTW",
-      "url": "https://www.eventbrite.co.uk/e/an-overview-of-irmer-for-all-x-ray-referrers-online-mtw-registration-1985789505868",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "How to Build Your Personal Brand with AI in 2027",
-      "url": "https://www.eventbrite.com/e/how-to-build-your-personal-brand-with-ai-in-2027-tickets-2000803416880",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "ABCs of Art Law:  H is for Heist",
-      "url": "https://www.eventbrite.com/e/abcs-of-art-law-h-is-for-heist-tickets-2003618420632",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "ed and Psy's Inclusion Bites",
-      "url": "https://www.eventbrite.co.uk/e/ed-and-psys-inclusion-bites-tickets-1989368903944",
+      "name": "The Human Benefits of Tubular Daylighting- 1-HSW SARA/AIA Approved",
+      "url": "https://www.eventbrite.com/e/the-human-benefits-of-tubular-daylighting-1-hsw-saraaia-approved-tickets-2005145864257",
       "startDate": "2026-12-15",
       "endDate": "2026-12-15",
       "location": "",
@@ -156,6 +90,50 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
+      "name": "Money Moves 2027: Own Your Worth, Build Your Wealth",
+      "url": "https://www.eventbrite.com/e/money-moves-2027-own-your-worth-build-your-wealth-tickets-2004731160868",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "location": "",
+      "performer": "",
+      "organizer": "",
+      "ticketPrice": "",
+      "source": "https://www.eventbrite.com/d/online/conference/"
+    },
+    {
+      "name": "Online Speed Networking by Agency Folk (16th Dec)",
+      "url": "https://www.eventbrite.co.uk/e/online-speed-networking-by-agency-folk-16th-dec-tickets-1998416060232",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "location": "",
+      "performer": "",
+      "organizer": "",
+      "ticketPrice": "",
+      "source": "https://www.eventbrite.com/d/online/conference/"
+    },
+    {
+      "name": "How to Build an eBay Reselling Side Hustle with AI in One Weekend",
+      "url": "https://www.eventbrite.com/e/how-to-build-an-ebay-reselling-side-hustle-with-ai-in-one-weekend-tickets-2003248766988",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "location": "",
+      "performer": "",
+      "organizer": "",
+      "ticketPrice": "",
+      "source": "https://www.eventbrite.com/d/online/conference/"
+    },
+    {
+      "name": "AI TECH & Startup Night — Manhattan, New York",
+      "url": "https://www.meetup.com/nomad-new-york/events/317044934/",
+      "startDate": "2026-12-16T23:00:00.000Z",
+      "endDate": "2026-12-16T23:00:00.000Z",
+      "location": "Tap Haus 33 — 14 E 33rd St, New York, NY 10016, USA, New York, NY, New York, NY, us",
+      "performer": "NOMAD — FOUNDERS & INVESTORS NORTH AMERICA",
+      "organizer": "NOMAD — FOUNDERS & INVESTORS NORTH AMERICA",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
       "name": "A Safe space for women with ADHD and Neurodivergence",
       "url": "https://www.meetup.com/peer-support-group-for-women-50-with-adhd/events/317491036/",
       "startDate": "2026-12-16T23:30:00.000Z",
@@ -167,19 +145,8 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "【重辦加開・篩查專場】CPT持續專業培訓課程 - 科技賦能合規教學系列：高效客戶名稱篩查及交易監察實務",
-      "url": "https://www.eventbrite.hk/e/cpt--tickets-2005113754215",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-17",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "But That’s What They Said! Conceptual Accuracy Beyond the Words",
-      "url": "https://www.eventbrite.com/e/but-thats-what-they-said-conceptual-accuracy-beyond-the-words-tickets-2002824849038",
+      "name": "68èmes palabres de l'amiable : écrivains publics et conseillers numériques",
+      "url": "https://www.eventbrite.fr/e/68emes-palabres-de-lamiable-ecrivains-publics-et-conseillers-numeriques-tickets-2004943645415",
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
       "location": "",
@@ -187,6 +154,17 @@
       "organizer": "",
       "ticketPrice": "",
       "source": "https://www.eventbrite.com/d/online/conference/"
+    },
+    {
+      "name": "How to Make Quantum Computing Accessible To Non-Physicists",
+      "url": "https://www.meetup.com/quantum-computing-and-big-data/events/317391689/",
+      "startDate": "2026-12-19T17:00:00.000Z",
+      "endDate": "2026-12-19T17:00:00.000Z",
+      "location": "",
+      "performer": "Quantum Computing and Data Science",
+      "organizer": "Quantum Computing and Data Science",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
       "name": "NYC Photo Walk: FiDi Holiday 🎄",
@@ -200,10 +178,43 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Financial Masterclass® - Improve Your 2027 Financial Plan",
-      "url": "https://www.eventbrite.com/e/financial-masterclass-improve-your-2027-financial-plan-tickets-2000289696328",
-      "startDate": "2027-01-07",
-      "endDate": "2027-01-08",
+      "name": "Let's talk AI",
+      "url": "https://www.meetup.com/machine-learning-workshop/events/316287417/",
+      "startDate": "2026-12-19T19:00:00.000Z",
+      "endDate": "2026-12-19T19:00:00.000Z",
+      "location": "",
+      "performer": "AI Office Hours",
+      "organizer": "AI Office Hours",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Winter Solstice Phone Photo Walk: Bookstores with Coffee Shops in Manhattan",
+      "url": "https://www.meetup.com/amcnynj/events/317597902/",
+      "startDate": "2026-12-20T17:00:00.000Z",
+      "endDate": "2026-12-20T17:00:00.000Z",
+      "location": "The Drama Book Shop — 266 W 39th St, New York, NY, New York, NY, US",
+      "performer": "Appalachian Mountain Club New York-North Jersey",
+      "organizer": "Appalachian Mountain Club New York-North Jersey",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "The future of AI",
+      "url": "https://www.meetup.com/happy-people-talks-and-classes/events/317400593/",
+      "startDate": "2027-01-03T17:00:00.000Z",
+      "endDate": "2027-01-03T17:00:00.000Z",
+      "location": "",
+      "performer": "Happy people talks New York",
+      "organizer": "Happy people talks New York",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "How to Land a Job in 2027: Launch Your Job Search With Confidence",
+      "url": "https://www.eventbrite.com/e/how-to-land-a-job-in-2027-launch-your-job-search-with-confidence-tickets-1995864782291",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-04",
       "location": "",
       "performer": "",
       "organizer": "",
@@ -211,21 +222,32 @@
       "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
-      "name": "Felt Cinema: Perfect Days (online discussion)",
-      "url": "https://www.meetup.com/felt-cinema-discussion-group/events/317612559/",
-      "startDate": "2027-01-10T16:00:00.000Z",
-      "endDate": "2027-01-10T16:00:00.000Z",
-      "location": "Bryant Park — New York, NY 10018, USA, New York, NY, New York, NY, us",
-      "performer": "Felt Cinema Discussion Group",
-      "organizer": "Felt Cinema Discussion Group",
+      "name": "How to Become the Person Organizations Want to Promote",
+      "url": "https://www.eventbrite.com/e/how-to-become-the-person-organizations-want-to-promote-tickets-2004101281883",
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-05",
+      "location": "",
+      "performer": "",
+      "organizer": "",
       "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+      "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
-      "name": "Wildlife Gardening Virtual Symposium 2027",
-      "url": "https://www.eventbrite.co.uk/e/wildlife-gardening-virtual-symposium-2027-tickets-1992304412128",
-      "startDate": "2027-01-13",
-      "endDate": "2027-01-13",
+      "name": "How to Build Your Personal Brand with AI in 2027",
+      "url": "https://www.eventbrite.com/e/how-to-build-your-personal-brand-with-ai-in-2027-tickets-2000801348694",
+      "startDate": "2027-01-06",
+      "endDate": "2027-01-06",
+      "location": "",
+      "performer": "",
+      "organizer": "",
+      "ticketPrice": "",
+      "source": "https://www.eventbrite.com/d/online/conference/"
+    },
+    {
+      "name": "Careers in Tech, Data & AI",
+      "url": "https://www.eventbrite.com/e/careers-in-tech-data-ai-tickets-2005313005180",
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-12",
       "location": "",
       "performer": "",
       "organizer": "",
@@ -244,10 +266,10 @@
       "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
-      "name": "Fundamentals of image-guided intervention in breast patients",
-      "url": "https://www.eventbrite.co.uk/e/fundamentals-of-image-guided-intervention-in-breast-patients-tickets-1991182541583",
-      "startDate": "2027-01-22",
-      "endDate": "2027-01-22",
+      "name": "2027 Solar Show",
+      "url": "https://www.eventbrite.ca/e/2027-solar-show-tickets-2003938420761",
+      "startDate": "2027-01-25",
+      "endDate": "2027-01-28",
       "location": "",
       "performer": "",
       "organizer": "",
@@ -277,10 +299,10 @@
       "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
-      "name": "Breast MRI Course",
-      "url": "https://www.eventbrite.co.uk/e/breast-mri-course-tickets-2001203887699",
-      "startDate": "2027-02-05",
-      "endDate": "2027-02-05",
+      "name": "01 | The Foundations - Understanding Government-Funded Aged Care",
+      "url": "https://www.eventbrite.com.au/e/01-the-foundations-understanding-government-funded-aged-care-tickets-2003748608026",
+      "startDate": "2027-01-28",
+      "endDate": "2027-01-28",
       "location": "",
       "performer": "",
       "organizer": "",
@@ -288,10 +310,10 @@
       "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
-      "name": "Linguists Collective Conference and International Mother Language Day 2027",
-      "url": "https://www.eventbrite.co.uk/e/linguists-collective-conference-and-international-mother-language-day-2027-tickets-2002202996059",
-      "startDate": "2027-02-21",
-      "endDate": "2027-02-21",
+      "name": "DEX Reporting for CHSP providers: From Basics to Reforms - Jan 27",
+      "url": "https://www.eventbrite.com.au/e/dex-reporting-for-chsp-providers-from-basics-to-reforms-jan-27-tickets-1999621831727",
+      "startDate": "2027-01-28",
+      "endDate": "2027-01-28",
       "location": "",
       "performer": "",
       "organizer": "",
@@ -299,10 +321,21 @@
       "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
-      "name": "TAMPA BAY BEAUTY EXPO 2027",
-      "url": "https://www.eventbrite.com/e/tampa-bay-beauty-expo-2027-tickets-1791551070479",
-      "startDate": "2027-04-12",
-      "endDate": "2027-04-12",
+      "name": "Refining Your Goals In 2027",
+      "url": "https://www.eventbrite.com/e/refining-your-goals-in-2027-tickets-2004989489536",
+      "startDate": "2027-01-29",
+      "endDate": "2027-01-29",
+      "location": "",
+      "performer": "",
+      "organizer": "",
+      "ticketPrice": "",
+      "source": "https://www.eventbrite.com/d/online/conference/"
+    },
+    {
+      "name": "The Talent Challenge: Skills Gaps, Retention and Future Leaders",
+      "url": "https://www.eventbrite.co.uk/e/the-talent-challenge-skills-gaps-retention-and-future-leaders-tickets-2005029804118",
+      "startDate": "2027-02-10",
+      "endDate": "2027-02-10",
       "location": "",
       "performer": "",
       "organizer": "",
