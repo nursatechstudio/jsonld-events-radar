@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-15T02:35:08.455Z",
+  "generatedAt": "2026-12-16T02:36:24.520Z",
   "events": [
+    {
+      "name": "AI TECH & Startup Night — Manhattan, New York",
+      "url": "https://www.meetup.com/nomad-new-york/events/317044934/",
+      "startDate": "2026-12-16T23:00:00.000Z",
+      "endDate": "2026-12-16T23:00:00.000Z",
+      "location": "Tap Haus 33 — 14 E 33rd St, New York, NY 10016, USA, New York, NY, New York, NY, us",
+      "performer": "NOMAD — FOUNDERS & INVESTORS NORTH AMERICA",
+      "organizer": "NOMAD — FOUNDERS & INVESTORS NORTH AMERICA",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
     {
       "name": "A Safe space for women with ADHD and Neurodivergence",
       "url": "https://www.meetup.com/peer-support-group-for-women-50-with-adhd/events/317491036/",
@@ -31,17 +42,6 @@
       "location": "Financial District — Financial District, New York, NY, USA, New York, NY, New York, NY, us",
       "performer": "Haze Photo Club NYC",
       "organizer": "Haze Photo Club NYC",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Challenges we're facing",
-      "url": "https://www.meetup.com/community-seeking-depth-and-aliveness/events/317636395/",
-      "startDate": "2026-12-20T16:30:00.000Z",
-      "endDate": "2026-12-20T16:30:00.000Z",
-      "location": "",
-      "performer": "Community seeking Depth and Aliveness",
-      "organizer": "Community seeking Depth and Aliveness",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
