@@ -1,50 +1,6 @@
 {
-  "generatedAt": "2026-12-16T17:31:42.198Z",
+  "generatedAt": "2026-12-17T13:42:27.933Z",
   "events": [
-    {
-      "name": "Flow Dance Cardio",
-      "url": "https://www.meetup.com/meetup-group-flowstateactivated/events/317818410/",
-      "startDate": "2026-12-16T18:00:00.000Z",
-      "endDate": "2026-12-16T18:00:00.000Z",
-      "location": "",
-      "performer": "Flow State Activated",
-      "organizer": "Flow State Activated",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "AI TECH & Startup Night — Manhattan, New York",
-      "url": "https://www.meetup.com/nomad-new-york/events/317044934/",
-      "startDate": "2026-12-16T23:00:00.000Z",
-      "endDate": "2026-12-16T23:00:00.000Z",
-      "location": "Tap Haus 33 — 14 E 33rd St, New York, NY 10016, USA, New York, NY, New York, NY, us",
-      "performer": "NOMAD — FOUNDERS & INVESTORS NORTH AMERICA",
-      "organizer": "NOMAD — FOUNDERS & INVESTORS NORTH AMERICA",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "A Safe space for women with ADHD and Neurodivergence",
-      "url": "https://www.meetup.com/peer-support-group-for-women-50-with-adhd/events/317491036/",
-      "startDate": "2026-12-16T23:30:00.000Z",
-      "endDate": "2026-12-16T23:30:00.000Z",
-      "location": "",
-      "performer": "Peer support group for women 50+ with ADHD",
-      "organizer": "Peer support group for women 50+ with ADHD",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Tech Gather NYC December Meetup",
-      "url": "https://www.meetup.com/tech-gather-nyc/events/317694870/",
-      "startDate": "2026-12-17T00:00:00.000Z",
-      "endDate": "2026-12-17T00:00:00.000Z",
-      "location": "Brickyard Craft Kitchen & Bar — 23 Park Pl, New York, NY 10007, USA, New York, NY, New York, NY, us",
-      "performer": "Tech Gather NYC",
-      "organizer": "Tech Gather NYC",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
     {
       "name": "*In Person* Practice and improve your public speaking skills!",
       "url": "https://www.meetup.com/greenspeakers/events/317148079/",
@@ -75,6 +31,17 @@
       "location": "Financial District — Financial District, New York, NY, USA, New York, NY, New York, NY, us",
       "performer": "Haze Photo Club NYC",
       "organizer": "Haze Photo Club NYC",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Let's talk AI",
+      "url": "https://www.meetup.com/machine-learning-workshop/events/316287417/",
+      "startDate": "2026-12-19T19:00:00.000Z",
+      "endDate": "2026-12-19T19:00:00.000Z",
+      "location": "",
+      "performer": "AI Office Hours",
+      "organizer": "AI Office Hours",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -112,13 +79,46 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Print & Sip 📕 (Williamsburg)",
-      "url": "https://www.meetup.com/hazenyc/events/317643670/",
-      "startDate": "2026-12-20T18:00:00.000Z",
-      "endDate": "2026-12-20T18:00:00.000Z",
-      "location": "Williamsburg — Williamsburg, Brooklyn, NY, USA, Brooklyn, NY, Brooklyn, NY, us",
-      "performer": "Haze Photo Club NYC",
-      "organizer": "Haze Photo Club NYC",
+      "name": "Free Launch Session: Introduction to The Work of Byron Katie",
+      "url": "https://www.meetup.com/the-work-of-byron-katie-in-toronto/events/317391394/",
+      "startDate": "2026-12-20T20:00:00.000Z",
+      "endDate": "2026-12-20T20:00:00.000Z",
+      "location": "",
+      "performer": "The Work of Byron Katie in Toronto",
+      "organizer": "The Work of Byron Katie in Toronto",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Matrimonial Matchmaking Event for Indian Singles in USA",
+      "url": "https://www.meetup.com/indian-speed-dating-matchmaking-events-in-usa/events/317188414/",
+      "startDate": "2026-12-20T23:30:00.000Z",
+      "endDate": "2026-12-20T23:30:00.000Z",
+      "location": "",
+      "performer": "Indian Speed Dating & Matchmaking Events in USA",
+      "organizer": "Indian Speed Dating & Matchmaking Events in USA",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "How to Leave Your Day Job in 2027  Without Building a Business From Scratch",
+      "url": "https://www.meetup.com/meetup-group-zcvnjmlh/events/317555275/",
+      "startDate": "2026-12-21T20:00:00.000Z",
+      "endDate": "2026-12-21T20:00:00.000Z",
+      "location": "",
+      "performer": "The Nomadic Entrepreneur New York",
+      "organizer": "The Nomadic Entrepreneur New York",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Week 6: A Life Worth Living",
+      "url": "https://www.meetup.com/the-single-women-s-society/events/317651733/",
+      "startDate": "2027-01-13T23:00:00.000Z",
+      "endDate": "2027-01-13T23:00:00.000Z",
+      "location": "",
+      "performer": "The Single Women’s Society",
+      "organizer": "The Single Women’s Society",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     }
