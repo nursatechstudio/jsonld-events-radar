@@ -1,58 +1,14 @@
 {
-  "generatedAt": "2026-12-20T12:48:51.701Z",
+  "generatedAt": "2026-12-21T16:06:04.770Z",
   "events": [
     {
-      "name": "☃️ WEST VILLAGE GIRL CLUB COFFEE WALK",
-      "url": "https://www.meetup.com/girlsgoexplorenyc/events/317585680/",
-      "startDate": "2026-12-20T16:00:00.000Z",
-      "endDate": "2026-12-20T16:00:00.000Z",
-      "location": "Partners Coffee — 44 Charles Street, New York, NY, New York, NY, us",
-      "performer": "Girls Go Explore NYC",
-      "organizer": "Girls Go Explore NYC",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Winter Solstice Phone Photo Walk: Bookstores with Coffee Shops in Manhattan",
-      "url": "https://www.meetup.com/amcnynj/events/317597902/",
-      "startDate": "2026-12-20T17:00:00.000Z",
-      "endDate": "2026-12-20T17:00:00.000Z",
-      "location": "The Drama Book Shop — 266 W 39th St, New York, NY, New York, NY, US",
-      "performer": "Appalachian Mountain Club New York-North Jersey",
-      "organizer": "Appalachian Mountain Club New York-North Jersey",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Free Launch Session: Introduction to The Work of Byron Katie",
-      "url": "https://www.meetup.com/the-work-of-byron-katie-in-toronto/events/317391394/",
-      "startDate": "2026-12-20T20:00:00.000Z",
-      "endDate": "2026-12-20T20:00:00.000Z",
+      "name": "Live CHRISTMAS in PARIS: The Xmas Village of the Hotel the Ville",
+      "url": "https://www.meetup.com/world-virtual-tours-ny-free-archeology-art-history-events/events/317518478/",
+      "startDate": "2026-12-21T16:30:00.000Z",
+      "endDate": "2026-12-21T16:30:00.000Z",
       "location": "",
-      "performer": "The Work of Byron Katie in Toronto",
-      "organizer": "The Work of Byron Katie in Toronto",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Spiritual Social Get-Together @ 115 E 57th St Atrium",
-      "url": "https://www.meetup.com/socially-awkward-but-im-trying/events/317738049/",
-      "startDate": "2026-12-20T21:00:00.000Z",
-      "endDate": "2026-12-20T21:00:00.000Z",
-      "location": "115 East 57th Street — 115 E 57th St, New York, NY 10022, USA, New York, NY, New York, NY, us",
-      "performer": "Socially Awkward but I'm Trying",
-      "organizer": "Socially Awkward but I'm Trying",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Matrimonial Matchmaking Event for Indian Singles in USA",
-      "url": "https://www.meetup.com/indian-speed-dating-matchmaking-events-in-usa/events/317188414/",
-      "startDate": "2026-12-20T23:30:00.000Z",
-      "endDate": "2026-12-20T23:30:00.000Z",
-      "location": "",
-      "performer": "Indian Speed Dating & Matchmaking Events in USA",
-      "organizer": "Indian Speed Dating & Matchmaking Events in USA",
+      "performer": "World Virtual Tours NY: FREE Archeology, Art, History Events",
+      "organizer": "World Virtual Tours NY: FREE Archeology, Art, History Events",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -68,6 +24,17 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
+      "name": "TOPSPIN - The NYC Ping Pong Meetup Group",
+      "url": "https://www.meetup.com/topspin-the-new-york-ping-pong-meetup-group/events/317837266/",
+      "startDate": "2026-12-21T23:30:00.000Z",
+      "endDate": "2026-12-21T23:30:00.000Z",
+      "location": "Spin New York — 48 E. 23 Street (Between Madison and Park Aves), New York, NY, New York, NY, us",
+      "performer": "TOPSPIN - The NYC Ping Pong Meetup Group",
+      "organizer": "TOPSPIN - The NYC Ping Pong Meetup Group",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
       "name": "Letting Go Talks - In Person and Online",
       "url": "https://www.meetup.com/lettinggocenter/events/317427913/",
       "startDate": "2026-12-22T00:00:00.000Z",
@@ -75,6 +42,39 @@
       "location": "1030 6th Avenue — 1030 6th Ave, New York, NY 10018, USA, New York, NY, New York, NY, us",
       "performer": "Letting Go Center - Daily Letting Go Sessions",
       "organizer": "Letting Go Center - Daily Letting Go Sessions",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Letting Go and the Power of Visualization",
+      "url": "https://www.meetup.com/letting-go-workshops/events/317471823/",
+      "startDate": "2026-12-22T00:00:00.000Z",
+      "endDate": "2026-12-22T00:00:00.000Z",
+      "location": "1030 6th Avenue — 1030 6th Ave, New York, NY 10018, USA, New York, NY, New York, NY, us",
+      "performer": "Letting Go Workshops",
+      "organizer": "Letting Go Workshops",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "A Walk in Saxon Woods (3.5 or 7 miles)- EASY",
+      "url": "https://www.meetup.com/amcnynj/events/317581173/",
+      "startDate": "2026-12-22T15:00:00.000Z",
+      "endDate": "2026-12-22T15:00:00.000Z",
+      "location": "",
+      "performer": "Appalachian Mountain Club New York-North Jersey",
+      "organizer": "Appalachian Mountain Club New York-North Jersey",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Bryant Park Winter Village - Holiday Visit",
+      "url": "https://www.meetup.com/vegetarian-nyc/events/317749994/",
+      "startDate": "2026-12-22T23:45:00.000Z",
+      "endDate": "2026-12-22T23:45:00.000Z",
+      "location": "Bryant Park — West 42nd Street and 6th Avenue, New York, NY, New York, NY, us",
+      "performer": "The New York City Vegetarian & Vegan Meetup",
+      "organizer": "The New York City Vegetarian & Vegan Meetup",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -101,24 +101,35 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "The future of AI",
-      "url": "https://www.meetup.com/happy-people-talks-and-classes/events/317400593/",
-      "startDate": "2027-01-03T17:00:00.000Z",
-      "endDate": "2027-01-03T17:00:00.000Z",
-      "location": "",
-      "performer": "Happy people talks New York",
-      "organizer": "Happy people talks New York",
+      "name": "AI & Tech Networking Event in New York by Ascent Valley",
+      "url": "https://www.meetup.com/startup-networking-founder-ecosystem-new-york/events/317602940/",
+      "startDate": "2026-12-23T23:00:00.000Z",
+      "endDate": "2026-12-23T23:00:00.000Z",
+      "location": "The Lobby Bar & Garden — 518 W 27th St Lower Level, New York, NY 10001, USA, New York, NY, New York, NY, us",
+      "performer": "Startup Networking & Founder Ecosystem | New York",
+      "organizer": "Startup Networking & Founder Ecosystem | New York",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Internationals and Language Mixer (English,Spanish, Italiano, Português)",
-      "url": "https://www.meetup.com/nyc-international-adventures-exchange/events/317490705/",
-      "startDate": "2027-01-14T23:30:00.000Z",
-      "endDate": "2027-01-14T23:30:00.000Z",
-      "location": "The High Note — 119 E 15th St, New York, NY 10003, USA, New York, NY, New York, NY, us",
-      "performer": "NYC International Adventures/LexPal Exchange",
-      "organizer": "NYC International Adventures/LexPal Exchange",
+      "name": "👯‍♀️ WILLIAMSBURG GIRL CLUB WALK",
+      "url": "https://www.meetup.com/girlsgoexplorenyc/events/317585242/",
+      "startDate": "2026-12-27T16:00:00.000Z",
+      "endDate": "2026-12-27T16:00:00.000Z",
+      "location": "Greenburg Café & Bar — 55 Franklin St, Brooklyn, NY 11222, USA, Brooklyn, NY, Brooklyn, NY, us",
+      "performer": "Girls Go Explore NYC",
+      "organizer": "Girls Go Explore NYC",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Deep Stress & Overthinking Reset: Live Guided Clinical Hypnotherapy Session",
+      "url": "https://www.meetup.com/new-york-vedic-astrology-meetup-group/events/317762820/",
+      "startDate": "2027-01-17T18:00:00.000Z",
+      "endDate": "2027-01-17T18:00:00.000Z",
+      "location": "",
+      "performer": "New York Vedic Astrology Meetup Group",
+      "organizer": "New York Vedic Astrology Meetup Group",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     }
