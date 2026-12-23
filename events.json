@@ -1,58 +1,36 @@
 {
-  "generatedAt": "2026-12-22T14:32:52.993Z",
+  "generatedAt": "2026-12-23T14:15:36.328Z",
   "events": [
     {
-      "name": "A Walk in Saxon Woods (3.5 or 7 miles)- EASY",
-      "url": "https://www.meetup.com/amcnynj/events/317581173/",
-      "startDate": "2026-12-22T15:00:00.000Z",
-      "endDate": "2026-12-22T15:00:00.000Z",
-      "location": "",
-      "performer": "Appalachian Mountain Club New York-North Jersey",
-      "organizer": "Appalachian Mountain Club New York-North Jersey",
+      "name": "Visit to the Rockefeller Christmas Tree",
+      "url": "https://www.meetup.com/group-carpe-diem/events/317674181/",
+      "startDate": "2026-12-23T19:30:00.000Z",
+      "endDate": "2026-12-23T19:30:00.000Z",
+      "location": "Ground Central Coffee Company — 55 E 52nd St, New York, NY, New York, NY, us",
+      "performer": "Carpe Diem",
+      "organizer": "Carpe Diem",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Bryant Park Winter Village - Holiday Visit",
-      "url": "https://www.meetup.com/vegetarian-nyc/events/317749994/",
-      "startDate": "2026-12-22T23:45:00.000Z",
-      "endDate": "2026-12-22T23:45:00.000Z",
-      "location": "Bryant Park — West 42nd Street and 6th Avenue, New York, NY, New York, NY, us",
-      "performer": "The New York City Vegetarian & Vegan Meetup",
-      "organizer": "The New York City Vegetarian & Vegan Meetup",
+      "name": "Aperitivo con Amici - CHELSEA -",
+      "url": "https://www.meetup.com/italian-chat/events/317662605/",
+      "startDate": "2026-12-23T22:30:00.000Z",
+      "endDate": "2026-12-23T22:30:00.000Z",
+      "location": "Lulla — 113 W 24th,, New York, NY, New York, NY, US",
+      "performer": "ITALIAN CHAT",
+      "organizer": "ITALIAN CHAT",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "🍜Asian Background Social: Lounge Asia Meetup (Easy English) @ New York 6pm",
-      "url": "https://www.meetup.com/loungeasiaamericas/events/317351778/",
-      "startDate": "2026-12-23T00:00:00.000Z",
-      "endDate": "2026-12-23T00:00:00.000Z",
-      "location": "The Folly — 92 W Houston St, New York, NY 10012, USA, New York, NY, New York, NY, us",
-      "performer": "🍜 Lounge Asia Americas | Asian Socials (Easy English)",
-      "organizer": "🍜 Lounge Asia Americas | Asian Socials (Easy English)",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "The Magic of Pretend: Main Character Energy",
-      "url": "https://www.meetup.com/the-long-table-a-seat-is-saved-for-you/events/317734129/",
-      "startDate": "2026-12-23T00:00:00.000Z",
-      "endDate": "2026-12-23T00:00:00.000Z",
-      "location": "",
-      "performer": "The Long Table: A seat is saved for you",
-      "organizer": "The Long Table: A seat is saved for you",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Exclusive Wellness Collective ** Game Night: We Forgot a Card (Jackbox.tv) **",
-      "url": "https://www.meetup.com/the-chronically-chill-meetup-group/events/317645807/",
+      "name": "You Are Not Alone - Group Support During Your Divorce",
+      "url": "https://www.meetup.com/support-through-divorce-process/events/317684014/",
       "startDate": "2026-12-23T23:30:00.000Z",
       "endDate": "2026-12-23T23:30:00.000Z",
       "location": "",
-      "performer": "The Chronically ChILL Meetup Group",
-      "organizer": "The Chronically ChILL Meetup Group",
+      "performer": "Support Through Divorce Process",
+      "organizer": "Support Through Divorce Process",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -90,17 +68,6 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Letting Go Talks - In Person and Online",
-      "url": "https://www.meetup.com/lettinggocenter/events/317427913/",
-      "startDate": "2026-12-29T00:00:00.000Z",
-      "endDate": "2026-12-29T00:00:00.000Z",
-      "location": "1030 6th Avenue — 1030 6th Ave, New York, NY 10018, USA, New York, NY, New York, NY, us",
-      "performer": "Letting Go Center - Daily Letting Go Sessions",
-      "organizer": "Letting Go Center - Daily Letting Go Sessions",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
       "name": "Letting Go and the Power of Visualization",
       "url": "https://www.meetup.com/letting-go-workshops/events/317471823/",
       "startDate": "2026-12-29T00:00:00.000Z",
@@ -112,13 +79,35 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "2027 Career & Wealth Blueprint: Decode Your Chart with Vedic & Nadi Astrology",
-      "url": "https://www.meetup.com/new-york-vedic-astrology-meetup-group/events/317762540/",
-      "startDate": "2027-01-09T18:00:28.000Z",
-      "endDate": "2027-01-09T18:00:28.000Z",
-      "location": "",
-      "performer": "New York Vedic Astrology Meetup Group",
-      "organizer": "New York Vedic Astrology Meetup Group",
+      "name": "Letting Go Talks - In Person and Online",
+      "url": "https://www.meetup.com/lettinggocenter/events/317427913/",
+      "startDate": "2026-12-29T00:00:00.000Z",
+      "endDate": "2026-12-29T00:00:00.000Z",
+      "location": "1030 6th Avenue — 1030 6th Ave, New York, NY 10018, USA, New York, NY, New York, NY, us",
+      "performer": "Letting Go Center - Daily Letting Go Sessions",
+      "organizer": "Letting Go Center - Daily Letting Go Sessions",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Visit to the Museum of the City of New York",
+      "url": "https://www.meetup.com/group-carpe-diem/events/317454612/",
+      "startDate": "2027-01-02T19:30:00.000Z",
+      "endDate": "2027-01-02T19:30:00.000Z",
+      "location": "Museum of the City of New York — 1220 5th Ave, New York, NY 10029, USA, New York, NY, New York, NY, us",
+      "performer": "Carpe Diem",
+      "organizer": "Carpe Diem",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Taste of Albania Dinner",
+      "url": "https://www.meetup.com/ethnyc-dining-out-meetups/events/317806011/",
+      "startDate": "2027-01-06T23:30:00.000Z",
+      "endDate": "2027-01-06T23:30:00.000Z",
+      "location": "Çka Ka Qëllue — 118 E 31st St, New York, NY 10016, USA, New York, NY, New York, NY, us",
+      "performer": "EthNYC Dining Out Meetups",
+      "organizer": "EthNYC Dining Out Meetups",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     }
