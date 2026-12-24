@@ -1,39 +1,6 @@
 {
-  "generatedAt": "2026-12-23T14:15:36.328Z",
+  "generatedAt": "2026-12-24T14:17:53.071Z",
   "events": [
-    {
-      "name": "Visit to the Rockefeller Christmas Tree",
-      "url": "https://www.meetup.com/group-carpe-diem/events/317674181/",
-      "startDate": "2026-12-23T19:30:00.000Z",
-      "endDate": "2026-12-23T19:30:00.000Z",
-      "location": "Ground Central Coffee Company — 55 E 52nd St, New York, NY, New York, NY, us",
-      "performer": "Carpe Diem",
-      "organizer": "Carpe Diem",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Aperitivo con Amici - CHELSEA -",
-      "url": "https://www.meetup.com/italian-chat/events/317662605/",
-      "startDate": "2026-12-23T22:30:00.000Z",
-      "endDate": "2026-12-23T22:30:00.000Z",
-      "location": "Lulla — 113 W 24th,, New York, NY, New York, NY, US",
-      "performer": "ITALIAN CHAT",
-      "organizer": "ITALIAN CHAT",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "You Are Not Alone - Group Support During Your Divorce",
-      "url": "https://www.meetup.com/support-through-divorce-process/events/317684014/",
-      "startDate": "2026-12-23T23:30:00.000Z",
-      "endDate": "2026-12-23T23:30:00.000Z",
-      "location": "",
-      "performer": "Support Through Divorce Process",
-      "organizer": "Support Through Divorce Process",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
     {
       "name": "Free hiphop dance class!",
       "url": "https://www.meetup.com/funeventsinny/events/315654766/",
@@ -57,6 +24,17 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
+      "name": "Improve Your Happiness",
+      "url": "https://www.meetup.com/improve-social-life-group/events/317818984/",
+      "startDate": "2026-12-27T00:00:00.000Z",
+      "endDate": "2026-12-27T00:00:00.000Z",
+      "location": "",
+      "performer": "Improve Social Life Group",
+      "organizer": "Improve Social Life Group",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
       "name": "👯‍♀️ WILLIAMSBURG GIRL CLUB WALK",
       "url": "https://www.meetup.com/girlsgoexplorenyc/events/317585242/",
       "startDate": "2026-12-27T16:00:00.000Z",
@@ -64,17 +42,6 @@
       "location": "Greenburg Café & Bar — 55 Franklin St, Brooklyn, NY 11222, USA, Brooklyn, NY, Brooklyn, NY, us",
       "performer": "Girls Go Explore NYC",
       "organizer": "Girls Go Explore NYC",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Letting Go and the Power of Visualization",
-      "url": "https://www.meetup.com/letting-go-workshops/events/317471823/",
-      "startDate": "2026-12-29T00:00:00.000Z",
-      "endDate": "2026-12-29T00:00:00.000Z",
-      "location": "1030 6th Avenue — 1030 6th Ave, New York, NY 10018, USA, New York, NY, New York, NY, us",
-      "performer": "Letting Go Workshops",
-      "organizer": "Letting Go Workshops",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -90,6 +57,50 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
+      "name": "Letting Go and the Power of Visualization",
+      "url": "https://www.meetup.com/letting-go-workshops/events/317471823/",
+      "startDate": "2026-12-29T00:00:00.000Z",
+      "endDate": "2026-12-29T00:00:00.000Z",
+      "location": "1030 6th Avenue — 1030 6th Ave, New York, NY 10018, USA, New York, NY, New York, NY, us",
+      "performer": "Letting Go Workshops",
+      "organizer": "Letting Go Workshops",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "🍜Asian Background Social: Lounge Asia Meetup (Easy English) @ New York 6pm EST",
+      "url": "https://www.meetup.com/loungeasiaamericas/events/317351779/",
+      "startDate": "2026-12-30T00:00:00.000Z",
+      "endDate": "2026-12-30T00:00:00.000Z",
+      "location": "Kingston Hall — 149 2nd Ave, New York, NY 10003, USA, New York, NY, New York, NY, us",
+      "performer": "🍜 Lounge Asia Americas | Asian Socials (Easy English)",
+      "organizer": "🍜 Lounge Asia Americas | Asian Socials (Easy English)",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Old World Sicily & Malta 2028 Q&A",
+      "url": "https://www.meetup.com/wanderbug-travel-club/events/317892894/",
+      "startDate": "2026-12-31T00:00:00.000Z",
+      "endDate": "2026-12-31T00:00:00.000Z",
+      "location": "",
+      "performer": "Wanderbug Travel Club",
+      "organizer": "Wanderbug Travel Club",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Boardgames at The Hugh in Midtown East!",
+      "url": "https://www.meetup.com/boardgame-icebreakers/events/315232530/",
+      "startDate": "2026-12-31T00:00:00.000Z",
+      "endDate": "2026-12-31T00:00:00.000Z",
+      "location": "The Hugh — 157 E 53rd St,, New York, NY, New York, NY, US",
+      "performer": "NYC Boardgame Icebreakers - Meet • Drink •  Play",
+      "organizer": "NYC Boardgame Icebreakers - Meet • Drink •  Play",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
       "name": "Visit to the Museum of the City of New York",
       "url": "https://www.meetup.com/group-carpe-diem/events/317454612/",
       "startDate": "2027-01-02T19:30:00.000Z",
@@ -101,13 +112,24 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Taste of Albania Dinner",
-      "url": "https://www.meetup.com/ethnyc-dining-out-meetups/events/317806011/",
-      "startDate": "2027-01-06T23:30:00.000Z",
-      "endDate": "2027-01-06T23:30:00.000Z",
-      "location": "Çka Ka Qëllue — 118 E 31st St, New York, NY 10016, USA, New York, NY, New York, NY, us",
-      "performer": "EthNYC Dining Out Meetups",
-      "organizer": "EthNYC Dining Out Meetups",
+      "name": "Founders, Investors & Talent Networking Mixer NYC",
+      "url": "https://www.meetup.com/startup-networking-founder-ecosystem-new-york/events/317602941/",
+      "startDate": "2027-01-06T23:00:00.000Z",
+      "endDate": "2027-01-06T23:00:00.000Z",
+      "location": "The Lobby Bar & Garden — 518 W 27th St Lower Level, New York, NY 10001, USA, New York, NY, New York, NY, us",
+      "performer": "Startup Networking & Founder Ecosystem | New York",
+      "organizer": "Startup Networking & Founder Ecosystem | New York",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Building a Brand 101",
+      "url": "https://www.meetup.com/startup-professionals-nyc/events/317290312/",
+      "startDate": "2027-01-15T00:00:00.000Z",
+      "endDate": "2027-01-15T00:00:00.000Z",
+      "location": "",
+      "performer": "Startup Professionals NYC",
+      "organizer": "Startup Professionals NYC",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     }
