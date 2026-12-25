@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-24T14:17:53.071Z",
+  "generatedAt": "2026-12-25T14:14:40.388Z",
   "events": [
+    {
+      "name": "Christmas Day Hike",
+      "url": "https://www.meetup.com/nybackpackers/events/317569198/",
+      "startDate": "2026-12-25T14:30:00.000Z",
+      "endDate": "2026-12-25T14:30:00.000Z",
+      "location": "Grand Central — 89 E 42nd St, New York, NY, New York, NY, us",
+      "performer": "New York Backpackers",
+      "organizer": "New York Backpackers",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
     {
       "name": "Free hiphop dance class!",
       "url": "https://www.meetup.com/funeventsinny/events/315654766/",
@@ -13,6 +24,17 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
+      "name": "Beyond Thought: An Online Chakra Meditation & Sound Healing",
+      "url": "https://www.meetup.com/the-curious-psyche-psychedelics-nature-personal-growth/events/317878122/",
+      "startDate": "2026-12-26T16:00:00.000Z",
+      "endDate": "2026-12-26T16:00:00.000Z",
+      "location": "",
+      "performer": "The Curious Psyche: Psychedelics, Nature & Personal Growth",
+      "organizer": "The Curious Psyche: Psychedelics, Nature & Personal Growth",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
       "name": "Empanadas Galore in Jackson Heights: Phone Photo Walk End of the year Gathering",
       "url": "https://www.meetup.com/amcnynj/events/317827689/",
       "startDate": "2026-12-26T16:00:00.000Z",
@@ -20,17 +42,6 @@
       "location": "La Gran Uruguaya — 85-06 37th Avenue, Jackson Heights, NY, Jackson Heights, NY, us",
       "performer": "Appalachian Mountain Club New York-North Jersey",
       "organizer": "Appalachian Mountain Club New York-North Jersey",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Improve Your Happiness",
-      "url": "https://www.meetup.com/improve-social-life-group/events/317818984/",
-      "startDate": "2026-12-27T00:00:00.000Z",
-      "endDate": "2026-12-27T00:00:00.000Z",
-      "location": "",
-      "performer": "Improve Social Life Group",
-      "organizer": "Improve Social Life Group",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -90,13 +101,13 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Boardgames at The Hugh in Midtown East!",
-      "url": "https://www.meetup.com/boardgame-icebreakers/events/315232530/",
-      "startDate": "2026-12-31T00:00:00.000Z",
-      "endDate": "2026-12-31T00:00:00.000Z",
-      "location": "The Hugh — 157 E 53rd St,, New York, NY, New York, NY, US",
-      "performer": "NYC Boardgame Icebreakers - Meet • Drink •  Play",
-      "organizer": "NYC Boardgame Icebreakers - Meet • Drink •  Play",
+      "name": "🎉🥂🎧 NYE 2027 SILENT DISCO EXTRAVAGANZA! 🪩💃🕺✨",
+      "url": "https://www.meetup.com/socially-awkward-but-im-trying/events/317541549/",
+      "startDate": "2027-01-01T00:30:00.000Z",
+      "endDate": "2027-01-01T00:30:00.000Z",
+      "location": "Bohemian Hall & Beer Garden — 29-19 24th Ave, Astoria, NY 11105, USA, Queens, NY, Queens, NY, us",
+      "performer": "Socially Awkward but I'm Trying",
+      "organizer": "Socially Awkward but I'm Trying",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -112,24 +123,13 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Founders, Investors & Talent Networking Mixer NYC",
-      "url": "https://www.meetup.com/startup-networking-founder-ecosystem-new-york/events/317602941/",
-      "startDate": "2027-01-06T23:00:00.000Z",
-      "endDate": "2027-01-06T23:00:00.000Z",
-      "location": "The Lobby Bar & Garden — 518 W 27th St Lower Level, New York, NY 10001, USA, New York, NY, New York, NY, us",
-      "performer": "Startup Networking & Founder Ecosystem | New York",
-      "organizer": "Startup Networking & Founder Ecosystem | New York",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Building a Brand 101",
-      "url": "https://www.meetup.com/startup-professionals-nyc/events/317290312/",
-      "startDate": "2027-01-15T00:00:00.000Z",
-      "endDate": "2027-01-15T00:00:00.000Z",
-      "location": "",
-      "performer": "Startup Professionals NYC",
-      "organizer": "Startup Professionals NYC",
+      "name": "THE OLD OLD WORLD",
+      "url": "https://www.meetup.com/maison-vin-nyc-byob-wine-dinners/events/317848992/",
+      "startDate": "2027-01-08T23:30:00.000Z",
+      "endDate": "2027-01-08T23:30:00.000Z",
+      "location": "Manhattan — Manhattan, New York, NY, USA, New York, NY, New York, NY, us",
+      "performer": "Maison Vin | NYC BYOB Wine Dinners",
+      "organizer": "Maison Vin | NYC BYOB Wine Dinners",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     }
