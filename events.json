@@ -1,25 +1,14 @@
 {
-  "generatedAt": "2026-12-29T15:23:22.954Z",
+  "generatedAt": "2026-12-30T14:40:12.217Z",
   "events": [
     {
-      "name": "Veg Night Out! Vegetarian/Vegan Holiday Party at Beauty & Essex",
-      "url": "https://www.meetup.com/vegetarian-nyc/events/317749607/",
-      "startDate": "2026-12-30T00:00:00.000Z",
-      "endDate": "2026-12-30T00:00:00.000Z",
-      "location": "Beauty & Essex — 146 Essex Street, New York, NY, New York, NY, us",
-      "performer": "The New York City Vegetarian & Vegan Meetup",
-      "organizer": "The New York City Vegetarian & Vegan Meetup",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "The Language Collective, Tuesdays Evening Language Exchange NYC",
-      "url": "https://www.meetup.com/language-collective/events/317586869/",
-      "startDate": "2026-12-30T00:00:00.000Z",
-      "endDate": "2026-12-30T00:00:00.000Z",
-      "location": "​La Diaspora — ​91 Baxter St, New York, NY 10013, new york, NY, new york, NY, us",
-      "performer": "The Language Collective",
-      "organizer": "The Language Collective",
+      "name": "You Are Not Alone - Group Support During Your Divorce",
+      "url": "https://www.meetup.com/support-through-divorce-process/events/317794541/",
+      "startDate": "2026-12-30T23:30:00.000Z",
+      "endDate": "2026-12-30T23:30:00.000Z",
+      "location": "",
+      "performer": "Support Through Divorce Process",
+      "organizer": "Support Through Divorce Process",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -46,6 +35,17 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
+      "name": "F*ck What People Think (FWPT) - A Year of Not Giving a F*ck",
+      "url": "https://www.meetup.com/killer-instinct/events/317862084/",
+      "startDate": "2027-01-02T15:00:00.000Z",
+      "endDate": "2027-01-02T15:00:00.000Z",
+      "location": "",
+      "performer": "Killer Instinct Society",
+      "organizer": "Killer Instinct Society",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
       "name": "5 Mile Three Bridges Hike",
       "url": "https://www.meetup.com/afternoonhiking/events/317935902/",
       "startDate": "2027-01-02T18:00:00.000Z",
@@ -68,28 +68,6 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "How to Land a Job in 2027: Launch Your Job Search With Confidence",
-      "url": "https://www.eventbrite.com/e/how-to-land-a-job-in-2027-launch-your-job-search-with-confidence-tickets-1995864782291",
-      "startDate": "2027-01-04",
-      "endDate": "2027-01-04",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "How to Build Your Personal Brand with AI in 2027",
-      "url": "https://www.eventbrite.com/e/how-to-build-your-personal-brand-with-ai-in-2027-tickets-2000801348694",
-      "startDate": "2027-01-06",
-      "endDate": "2027-01-06",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
       "name": "Founders, Investors & Talent Networking Mixer NYC",
       "url": "https://www.meetup.com/startup-networking-founder-ecosystem-new-york/events/317602941/",
       "startDate": "2027-01-06T23:00:00.000Z",
@@ -101,37 +79,15 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Strategic Planning That Actually Works for Freelancers",
-      "url": "https://www.eventbrite.com/e/strategic-planning-that-actually-works-for-freelancers-tickets-2006383805974",
-      "startDate": "2027-01-07",
-      "endDate": "2027-01-07",
+      "name": "A Course in Miracles: Lesson 7 Tonight + Guided Hypnosis (Free, Zoom)",
+      "url": "https://www.meetup.com/a-course-in-miracles-one-lesson-a-day-online/events/317905015/",
+      "startDate": "2027-01-08T01:00:00.000Z",
+      "endDate": "2027-01-08T01:00:00.000Z",
       "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Stop Doing Tasks Someone Else Could Do [ONLINE]",
-      "url": "https://www.meetup.com/new-york-ai-founders-entrepreneurs-club/events/317811758/",
-      "startDate": "2027-01-07T22:00:00.000Z",
-      "endDate": "2027-01-07T22:00:00.000Z",
-      "location": "",
-      "performer": "New York AI Founders & Entrepreneurs Club",
-      "organizer": "New York AI Founders & Entrepreneurs Club",
+      "performer": "A Course in Miracles: One Lesson a Day",
+      "organizer": "A Course in Miracles: One Lesson a Day",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "The Great Referral Rush",
-      "url": "https://www.eventbrite.ca/e/the-great-referral-rush-tickets-2006043559287",
-      "startDate": "2027-01-08",
-      "endDate": "2027-01-08",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
     },
     {
       "name": "Start your weekend at The New York Historical's library",
@@ -156,180 +112,26 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "The ECC Virtual Summit 2027",
-      "url": "https://www.eventbrite.ca/e/the-ecc-virtual-summit-2027-tickets-1999299196717",
-      "startDate": "2027-01-16",
-      "endDate": "2027-01-17",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Central Park Loop",
-      "url": "https://www.meetup.com/meetup-group-ssbfojyr/events/317402250/",
-      "startDate": "2027-01-16T15:00:00.000Z",
-      "endDate": "2027-01-16T15:00:00.000Z",
-      "location": "111 Central Park North — 111 Central Pk N, New York, NY 10026, USA, New York, NY, New York, NY, us",
-      "performer": "Walkers United",
-      "organizer": "Walkers United",
+      "name": "Jan 11th, 2027 NYC Quantum Computing In Person and Zoom Meetup",
+      "url": "https://www.meetup.com/new-york-quantum-computing-meetup/events/317899494/",
+      "startDate": "2027-01-11T23:00:00.000Z",
+      "endDate": "2027-01-11T23:00:00.000Z",
+      "location": "55 East 52nd Street — 55 E 52nd St, New York, NY 10055, USA, New York, NY, New York, NY, us",
+      "performer": "New York Quantum Computing Meetup",
+      "organizer": "New York Quantum Computing Meetup",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Leading with Kindness: A Practical Approach",
-      "url": "https://www.eventbrite.co.uk/e/leading-with-kindness-a-practical-approach-tickets-2004435437351",
-      "startDate": "2027-01-20",
-      "endDate": "2027-01-20",
+      "name": "AI and the Collective Unconscious",
+      "url": "https://www.meetup.com/unconscious/events/317858465/",
+      "startDate": "2027-01-23T15:00:00.000Z",
+      "endDate": "2027-01-23T15:00:00.000Z",
       "location": "",
-      "performer": "",
-      "organizer": "",
+      "performer": "How to Explore Your Unconscious",
+      "organizer": "How to Explore Your Unconscious",
       "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Dévoilement des critères de fixation de loyer 2027",
-      "url": "https://www.eventbrite.ca/e/devoilement-des-criteres-de-fixation-de-loyer-2027-tickets-2004968436566",
-      "startDate": "2027-01-20",
-      "endDate": "2027-01-20",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Contract Management: Understanding Clauses, Avoiding Risk, Managing Payment",
-      "url": "https://www.eventbrite.co.uk/e/contract-management-understanding-clauses-avoiding-risk-managing-payment-tickets-2003959285167",
-      "startDate": "2027-01-20",
-      "endDate": "2027-01-20",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "2027 Solar Show",
-      "url": "https://www.eventbrite.ca/e/2027-solar-show-tickets-2003938420761",
-      "startDate": "2027-01-25",
-      "endDate": "2027-01-28",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "January 2027 Virtual Lunchtime Lecture",
-      "url": "https://www.eventbrite.com/e/january-2027-virtual-lunchtime-lecture-tickets-2004728281255",
-      "startDate": "2027-01-26",
-      "endDate": "2027-01-26",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "The UK Masterclasses: Transform Your Travel Writing",
-      "url": "https://www.eventbrite.co.uk/e/the-uk-masterclasses-transform-your-travel-writing-tickets-2003717086745",
-      "startDate": "2027-01-26",
-      "endDate": "2027-01-26",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Change: Like it or loathe it? Practical ways to make it work for you",
-      "url": "https://www.eventbrite.co.uk/e/change-like-it-or-loathe-it-practical-ways-to-make-it-work-for-you-tickets-2004360548356",
-      "startDate": "2027-01-27",
-      "endDate": "2027-01-27",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Planting in a post AI world",
-      "url": "https://www.eventbrite.co.uk/e/planting-in-a-post-ai-world-tickets-2003064044478",
-      "startDate": "2027-01-27",
-      "endDate": "2027-01-27",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Transportation Conference 2027",
-      "url": "https://www.eventbrite.ca/e/transportation-conference-2027-tickets-2004824337562",
-      "startDate": "2027-02-03",
-      "endDate": "2027-02-04",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Breast MRI Course",
-      "url": "https://www.eventbrite.co.uk/e/breast-mri-course-tickets-2001203887699",
-      "startDate": "2027-02-05",
-      "endDate": "2027-02-05",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "WIFFT 2027",
-      "url": "https://www.eventbrite.com/e/wifft-2027-tickets-2006321300017",
-      "startDate": "2027-02-06",
-      "endDate": "2027-02-06",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Linguists Collective Conference and International Mother Language Day 2027",
-      "url": "https://www.eventbrite.co.uk/e/linguists-collective-conference-and-international-mother-language-day-2027-tickets-2002202996059",
-      "startDate": "2027-02-21",
-      "endDate": "2027-02-21",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "How to Deliver Breakthrough Results without Breaking your People",
-      "url": "https://www.eventbrite.co.uk/e/how-to-deliver-breakthrough-results-without-breaking-your-people-tickets-2005036476074",
-      "startDate": "2027-02-24",
-      "endDate": "2027-02-24",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "2026 Membership Dues/Renewal",
-      "url": "https://www.eventbrite.com/e/2026-membership-duesrenewal-tickets-1988437195178",
-      "startDate": "2027-12-31",
-      "endDate": "2027-12-31",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     }
   ]
 }
