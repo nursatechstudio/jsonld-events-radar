@@ -1,28 +1,6 @@
 {
-  "generatedAt": "2026-12-31T14:51:58.355Z",
+  "generatedAt": "2027-01-01T15:19:05.139Z",
   "events": [
-    {
-      "name": "Women's Peer Support",
-      "url": "https://www.meetup.com/find-your-voice-peer-support/events/316299414/",
-      "startDate": "2026-12-31T17:00:00.000Z",
-      "endDate": "2026-12-31T17:00:00.000Z",
-      "location": "",
-      "performer": "Find Your Voice Now- Peer Support Groups for ALL",
-      "organizer": "Find Your Voice Now- Peer Support Groups for ALL",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "🎉🥂🎧 NYE 2027 SILENT DISCO EXTRAVAGANZA! 🪩💃🕺✨",
-      "url": "https://www.meetup.com/socially-awkward-but-im-trying/events/317541549/",
-      "startDate": "2027-01-01T00:30:00.000Z",
-      "endDate": "2027-01-01T00:30:00.000Z",
-      "location": "Bohemian Hall & Beer Garden — 29-19 24th Ave, Astoria, NY 11105, USA, Queens, NY, Queens, NY, us",
-      "performer": "Socially Awkward but I'm Trying",
-      "organizer": "Socially Awkward but I'm Trying",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
     {
       "name": "F*ck What People Think (FWPT) - A Year of Not Giving a F*ck",
       "url": "https://www.meetup.com/killer-instinct/events/317862084/",
@@ -31,6 +9,17 @@
       "location": "",
       "performer": "Killer Instinct Society",
       "organizer": "Killer Instinct Society",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "Free hiphop dance class!",
+      "url": "https://www.meetup.com/funeventsinny/events/315654769/",
+      "startDate": "2027-01-02T16:00:00.000Z",
+      "endDate": "2027-01-02T16:00:00.000Z",
+      "location": "X-Space LIC — 40-46 24th Street, Queens County, NY, Queens County, NY, US",
+      "performer": "Fun events in NY!",
+      "organizer": "Fun events in NY!",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -46,39 +35,6 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Visit to the Museum of the City of New York",
-      "url": "https://www.meetup.com/group-carpe-diem/events/317454612/",
-      "startDate": "2027-01-02T19:30:00.000Z",
-      "endDate": "2027-01-02T19:30:00.000Z",
-      "location": "Museum of the City of New York — 1220 5th Ave, New York, NY 10029, USA, New York, NY, New York, NY, us",
-      "performer": "Carpe Diem",
-      "organizer": "Carpe Diem",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "🌿🥂 Saturday Rooftop Escape at Vintage Green Rooftop! 🌇✨",
-      "url": "https://www.meetup.com/socially-awkward-but-im-trying/events/317886969/",
-      "startDate": "2027-01-02T21:00:00.000Z",
-      "endDate": "2027-01-02T21:00:00.000Z",
-      "location": "Vintage Green Rooftop — 303 Lexington Ave 16th Floor, New York, NY 10016, USA, New York, NY, New York, NY, us",
-      "performer": "Socially Awkward but I'm Trying",
-      "organizer": "Socially Awkward but I'm Trying",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "How to Land a Job in 2027: Launch Your Job Search With Confidence",
-      "url": "https://www.eventbrite.com/e/how-to-land-a-job-in-2027-launch-your-job-search-with-confidence-tickets-1995864782291",
-      "startDate": "2027-01-04",
-      "endDate": "2027-01-04",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
       "name": "Rediscovering Yourself: Who Am I Now? | Free Women's Group Coaching",
       "url": "https://www.meetup.com/womens-emotional-well-being-personal-growth/events/317911632/",
       "startDate": "2027-01-04T23:30:00.000Z",
@@ -90,37 +46,15 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "How to Write a Novel in 40–80 Hours and Choose Your Publishing Path",
-      "url": "https://www.eventbrite.com/e/how-to-write-a-novel-in-4080-hours-and-choose-your-publishing-path-tickets-2007437233805",
-      "startDate": "2027-01-05",
-      "endDate": "2027-01-05",
-      "location": "",
-      "performer": "",
-      "organizer": "",
+      "name": "🍜Asian Background Social: Lounge Asia Meetup (Easy English) @ New York 6pm EST",
+      "url": "https://www.meetup.com/loungeasiaamericas/events/317351780/",
+      "startDate": "2027-01-06T00:00:00.000Z",
+      "endDate": "2027-01-06T00:00:00.000Z",
+      "location": "Kingston Hall — 149 2nd Ave, New York, NY 10003, USA, New York, NY, New York, NY, us",
+      "performer": "🍜 Lounge Asia Americas | Asian Socials (Easy English)",
+      "organizer": "🍜 Lounge Asia Americas | Asian Socials (Easy English)",
       "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "How to Become the Person Organizations Want to Promote",
-      "url": "https://www.eventbrite.com/e/how-to-become-the-person-organizations-want-to-promote-tickets-2004101281883",
-      "startDate": "2027-01-05",
-      "endDate": "2027-01-05",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Side Hustle to Sustainable Career: Pricing Your Work",
-      "url": "https://www.eventbrite.com/e/side-hustle-to-sustainable-career-pricing-your-work-tickets-2006065660392",
-      "startDate": "2027-01-06",
-      "endDate": "2027-01-06",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
       "name": "Founders, Investors & Talent Networking Mixer NYC",
@@ -130,39 +64,6 @@
       "location": "The Lobby Bar & Garden — 518 W 27th St Lower Level, New York, NY 10001, USA, New York, NY, New York, NY, us",
       "performer": "Startup Networking & Founder Ecosystem | New York",
       "organizer": "Startup Networking & Founder Ecosystem | New York",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Strategic Planning That Actually Works for Freelancers",
-      "url": "https://www.eventbrite.com/e/strategic-planning-that-actually-works-for-freelancers-tickets-2006383805974",
-      "startDate": "2027-01-07",
-      "endDate": "2027-01-07",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Recognising Perpetrators of Domestic Abuse: Understanding & Theory (Online)",
-      "url": "https://www.eventbrite.co.uk/e/recognising-perpetrators-of-domestic-abuse-understanding-theory-online-tickets-1990404124316",
-      "startDate": "2027-01-07",
-      "endDate": "2027-01-07",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "A Course in Miracles: Lesson 7 Tonight + Guided Hypnosis (Free, Zoom)",
-      "url": "https://www.meetup.com/a-course-in-miracles-one-lesson-a-day-online/events/317905015/",
-      "startDate": "2027-01-08T01:00:00.000Z",
-      "endDate": "2027-01-08T01:00:00.000Z",
-      "location": "",
-      "performer": "A Course in Miracles: One Lesson a Day",
-      "organizer": "A Course in Miracles: One Lesson a Day",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -178,6 +79,17 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
+      "name": "Chelsea Art Gallery Crawl!",
+      "url": "https://www.meetup.com/socially-awkward-but-im-trying/events/317888326/",
+      "startDate": "2027-01-09T19:00:00.000Z",
+      "endDate": "2027-01-09T19:00:00.000Z",
+      "location": "Marquee — 289 10th Avenue, New York, NY, New York, NY, US",
+      "performer": "Socially Awkward but I'm Trying",
+      "organizer": "Socially Awkward but I'm Trying",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
       "name": "Winter by the water West Side Walk",
       "url": "https://www.meetup.com/nyc-gallivanting-gatherers/events/317728639/",
       "startDate": "2027-01-10T17:45:00.000Z",
@@ -189,114 +101,15 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "Level 4 Award in Foundations of Security & Risk Management",
-      "url": "https://www.eventbrite.co.uk/e/level-4-award-in-foundations-of-security-risk-management-tickets-2005468633669",
-      "startDate": "2027-01-11",
-      "endDate": "2027-01-15",
+      "name": "ChatGPT Work & Codex: Hands-On AI (No Coding Required - 21st Jan 2027)",
+      "url": "https://www.meetup.com/ai-networking-lab-nyc-virtual/events/317664714/",
+      "startDate": "2027-01-21T23:30:00.000Z",
+      "endDate": "2027-01-21T23:30:00.000Z",
       "location": "",
-      "performer": "",
-      "organizer": "",
+      "performer": "AI Networking Lab (NYC & Virtual)",
+      "organizer": "AI Networking Lab (NYC & Virtual)",
       "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Position Yourself for Better Clients and Bigger Budgets",
-      "url": "https://www.eventbrite.com/e/position-yourself-for-better-clients-and-bigger-budgets-tickets-2006838280319",
-      "startDate": "2027-01-12",
-      "endDate": "2027-01-12",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Five smarter ways to use AI for PR in 2027",
-      "url": "https://www.eventbrite.co.uk/e/five-smarter-ways-to-use-ai-for-pr-in-2027-tickets-2005626429641",
-      "startDate": "2027-01-12",
-      "endDate": "2027-01-12",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Webinar Better Data is Everyone’s Job",
-      "url": "https://www.eventbrite.com/e/webinar-better-data-is-everyones-job-tickets-2004972445557",
-      "startDate": "2027-01-12",
-      "endDate": "2027-01-12",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Careers in Tech, Data & AI",
-      "url": "https://www.eventbrite.com/e/careers-in-tech-data-ai-tickets-2005313005180",
-      "startDate": "2027-01-12",
-      "endDate": "2027-01-12",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Letting your pencil guide your design with Chris Grampp",
-      "url": "https://www.eventbrite.com/e/letting-your-pencil-guide-your-design-with-chris-grampp-tickets-2006402155859",
-      "startDate": "2027-01-13",
-      "endDate": "2027-01-13",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Speak for Profit: Attract Clients With Your Expertise",
-      "url": "https://www.eventbrite.com/e/speak-for-profit-attract-clients-with-your-expertise-tickets-2007324213759",
-      "startDate": "2027-01-15",
-      "endDate": "2027-01-15",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Make Space For Girls - CPD",
-      "url": "https://www.eventbrite.co.uk/e/make-space-for-girls-cpd-tickets-2005381570260",
-      "startDate": "2027-01-20",
-      "endDate": "2027-01-20",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "You're Not Behind: Your First Practical Win with AI",
-      "url": "https://www.eventbrite.com/e/youre-not-behind-your-first-practical-win-with-ai-tickets-2006201758465",
-      "startDate": "2027-01-20",
-      "endDate": "2027-01-20",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Mental Health Awareness Training",
-      "url": "https://www.eventbrite.com/e/mental-health-awareness-training-tickets-1992514608832",
-      "startDate": "2027-01-21",
-      "endDate": "2027-01-21",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
       "name": "AI and the Collective Unconscious",
@@ -308,50 +121,6 @@
       "organizer": "How to Explore Your Unconscious",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Break Free from Imposter Syndrome and Empower Success",
-      "url": "https://www.eventbrite.co.uk/e/break-free-from-imposter-syndrome-and-empower-success-registration-1034815911247",
-      "startDate": "2027-01-27",
-      "endDate": "2027-01-27",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Know Your Numbers",
-      "url": "https://www.eventbrite.com.au/e/know-your-numbers-tickets-2005418474642",
-      "startDate": "2027-02-03",
-      "endDate": "2027-02-03",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "The Talent Challenge: Skills Gaps, Retention and Future Leaders",
-      "url": "https://www.eventbrite.co.uk/e/the-talent-challenge-skills-gaps-retention-and-future-leaders-tickets-2005029804118",
-      "startDate": "2027-02-10",
-      "endDate": "2027-02-10",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
-    },
-    {
-      "name": "Rethinking retirement: Strategies for your financial future",
-      "url": "https://www.eventbrite.com/e/rethinking-retirement-strategies-for-your-financial-future-tickets-2005971211894",
-      "startDate": "2027-02-26",
-      "endDate": "2027-02-26",
-      "location": "",
-      "performer": "",
-      "organizer": "",
-      "ticketPrice": "",
-      "source": "https://www.eventbrite.com/d/online/conference/"
     }
   ]
 }
