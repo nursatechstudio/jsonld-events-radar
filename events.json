@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:19:05.139Z",
+  "generatedAt": "2027-01-02T13:59:58.133Z",
   "events": [
     {
       "name": "F*ck What People Think (FWPT) - A Year of Not Giving a F*ck",
@@ -24,6 +24,17 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
+      "name": "On Becoming a Person by Carl Rogers (week 1)",
+      "url": "https://www.meetup.com/reading-philosophy/events/317550257/",
+      "startDate": "2027-01-02T17:30:00.000Z",
+      "endDate": "2027-01-02T17:30:00.000Z",
+      "location": "Pier 57 — 25 11th Avenue, New York, NY, New York, NY, us",
+      "performer": "NYC Philosophy and Psychology Readers Community",
+      "organizer": "NYC Philosophy and Psychology Readers Community",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
       "name": "5 Mile Three Bridges Hike",
       "url": "https://www.meetup.com/afternoonhiking/events/317935902/",
       "startDate": "2027-01-02T18:00:00.000Z",
@@ -31,6 +42,17 @@
       "location": "West of the Marcy Ave Subway Stop on J/M/Z Subway — Havermeyer St & Broadway, Brooklyn, NY, Brooklyn, NY, us",
       "performer": "The New York Afternoon Hiking Meetup",
       "organizer": "The New York Afternoon Hiking Meetup",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
+      "name": "🌿🥂 Saturday Rooftop Escape at Vintage Green Rooftop! 🌇✨",
+      "url": "https://www.meetup.com/socially-awkward-but-im-trying/events/317886969/",
+      "startDate": "2027-01-02T21:00:00.000Z",
+      "endDate": "2027-01-02T21:00:00.000Z",
+      "location": "Vintage Green Rooftop — 303 Lexington Ave 16th Floor, New York, NY 10016, USA, New York, NY, New York, NY, us",
+      "performer": "Socially Awkward but I'm Trying",
+      "organizer": "Socially Awkward but I'm Trying",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -46,6 +68,17 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
+      "name": "What Do I Really Want? Finding Clarity and Direction in the New Year",
+      "url": "https://www.meetup.com/meetup-group-jwisvwhj/events/317729697/",
+      "startDate": "2027-01-05T00:00:00.000Z",
+      "endDate": "2027-01-05T00:00:00.000Z",
+      "location": "",
+      "performer": "The Art of Conscious Living",
+      "organizer": "The Art of Conscious Living",
+      "ticketPrice": "",
+      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
+    },
+    {
       "name": "🍜Asian Background Social: Lounge Asia Meetup (Easy English) @ New York 6pm EST",
       "url": "https://www.meetup.com/loungeasiaamericas/events/317351780/",
       "startDate": "2027-01-06T00:00:00.000Z",
@@ -53,17 +86,6 @@
       "location": "Kingston Hall — 149 2nd Ave, New York, NY 10003, USA, New York, NY, New York, NY, us",
       "performer": "🍜 Lounge Asia Americas | Asian Socials (Easy English)",
       "organizer": "🍜 Lounge Asia Americas | Asian Socials (Easy English)",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "Founders, Investors & Talent Networking Mixer NYC",
-      "url": "https://www.meetup.com/startup-networking-founder-ecosystem-new-york/events/317602941/",
-      "startDate": "2027-01-06T23:00:00.000Z",
-      "endDate": "2027-01-06T23:00:00.000Z",
-      "location": "The Lobby Bar & Garden — 518 W 27th St Lower Level, New York, NY 10001, USA, New York, NY, New York, NY, us",
-      "performer": "Startup Networking & Founder Ecosystem | New York",
-      "organizer": "Startup Networking & Founder Ecosystem | New York",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
@@ -101,24 +123,13 @@
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     },
     {
-      "name": "ChatGPT Work & Codex: Hands-On AI (No Coding Required - 21st Jan 2027)",
-      "url": "https://www.meetup.com/ai-networking-lab-nyc-virtual/events/317664714/",
-      "startDate": "2027-01-21T23:30:00.000Z",
-      "endDate": "2027-01-21T23:30:00.000Z",
+      "name": "History of Korean Indie Music",
+      "url": "https://www.meetup.com/hey-seoul-korean-language-and-culture-meetup-group/events/318043978/",
+      "startDate": "2027-01-15T00:00:00.000Z",
+      "endDate": "2027-01-15T00:00:00.000Z",
       "location": "",
-      "performer": "AI Networking Lab (NYC & Virtual)",
-      "organizer": "AI Networking Lab (NYC & Virtual)",
-      "ticketPrice": "",
-      "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
-    },
-    {
-      "name": "AI and the Collective Unconscious",
-      "url": "https://www.meetup.com/unconscious/events/317858465/",
-      "startDate": "2027-01-23T15:00:00.000Z",
-      "endDate": "2027-01-23T15:00:00.000Z",
-      "location": "",
-      "performer": "How to Explore Your Unconscious",
-      "organizer": "How to Explore Your Unconscious",
+      "performer": "SAI 사이: Korean Language, Art, and Culture Meetup Group",
+      "organizer": "SAI 사이: Korean Language, Art, and Culture Meetup Group",
       "ticketPrice": "",
       "source": "https://www.meetup.com/find/?source=EVENTS&location=us--nyc"
     }
